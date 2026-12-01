@@ -17,7 +17,7 @@ jobs:
   deploy-main:
     needs: [build]
     if: github.ref == 'refs/heads/main'
-    uses: jco-digital/deploy-wp-action/.github/workflows/server-deploy.yml@4
+    uses: jco-digital/deploy-wp-action/.github/workflows/server-deploy.yml@v4
     with:
       server_url: jco@gb.bojaco.com
       base_path: files
@@ -32,7 +32,7 @@ jobs:
   deploy-develop:
     needs: [build]
     if: github.ref == 'refs/heads/develop'
-    uses: jco-digital/deploy-wp-action/.github/workflows/server-deploy.yml@4
+    uses: jco-digital/deploy-wp-action/.github/workflows/server-deploy.yml@v4
     with:
       server_url: jco@vanillastag.bojaco.com
       base_path: files
