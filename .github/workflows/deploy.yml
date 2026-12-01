@@ -9,7 +9,7 @@ on:
 jobs:
   build:
     if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop'
-    uses: jco-digital/deploy-wp-action/.github/workflows/build-project.yml@4
+    uses: jco-digital/deploy-wp-action/.github/workflows/build-project.yml@v4
     with:
       php_version: 8.2
       slack_channel: CU8LPT03W
