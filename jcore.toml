@@ -10,3 +10,8 @@ replace = ["//jco.gb.bojaco.com|//jco.localhost"]
 branch = "gintonic"
 pluginInstall = "remote"
 dbPrefix = "zpp_"
+
+[branch-develop]
+remoteDomain = "jco.staging.bojaco.com"
+remoteHost = "jco@vanillastag.bojaco.com"
+replace = []
