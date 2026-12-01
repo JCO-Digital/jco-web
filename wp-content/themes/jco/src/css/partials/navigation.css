@@ -171,79 +171,8 @@
   }
 }
 
-/* Desktop navigation styles. */
-@media (width >= var(--breakpoint-md)) and (height >= 550px) {
-  html {
-    margin-right: var(--jcore-bar);
-  }
-  #jcore-nav {
-    &.sticky {
-      left: unset;
-      bottom: 0;
-    }
-    width: var(--jcore-bar);
-
-    .brand {
-      position: absolute;
-      z-index: 1;
-      top: 120px;
-      right: -20px;
-      transition:
-        top 200ms,
-        right 200ms;
-
-      .logo {
-        transition: transform 200ms;
-        transform: rotate(90deg);
-      }
-    }
-
-    .lang {
-      width: 84px;
-      font-size: 1.2rem;
-      margin-left: -40px;
-      position: absolute;
-      transform: rotate(90deg);
-      top: 43%;
-      right: -12px;
-    }
-
-    &:has(.menu-open) {
-      .brand {
-        top: 20px;
-        right: 300px;
-        .logo {
-          transform: rotate(0deg);
-        }
-      }
-    }
-  }
-  #spacer_0 {
-    display: none;
-  }
-
-  button.toggle {
-    margin-top: 8px;
-  }
-
-  #menu-card {
-    top: 0;
-    right: 61px;
-    bottom: 0;
-    width: 0;
-    transition: width 200ms;
-    border-top: var(--jcore-bar) solid var(--jcore-card-background);
-    &.menu-open {
-      width: var(--jcore-menu-width);
-    }
-  }
-  #jcore-menu {
-    width: calc(var(--jcore-menu-width) - var(--wp--preset--spacing--60) * 2);
-  }
-}
-
-/* Mobile navigation styles. */
-@media (width < var(--breakpoint-md)), (height < 550px) {
+/* Mobile navigation styles. Desktop navigation lives in desktop-navigation.css. */
+@media (width < var(--breakpoint-xl)) {
   #jcore-nav {
     display: flex;
     flex-direction: row;

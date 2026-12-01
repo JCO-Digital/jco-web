@@ -15,6 +15,7 @@ use Timber\Timber;
 require_once __DIR__ . '/includes/init.php';
 require_once __DIR__ . '/includes/modules.php';
 require_once __DIR__ . '/includes/menu-header-footer.php';
+require_once __DIR__ . '/includes/navigation.php';
 require_once __DIR__ . '/includes/images.php';
 require_once __DIR__ . '/includes/timber.php';
 require_once __DIR__ . '/includes/archive.php';
@@ -254,6 +255,10 @@ function scripts() {
 		array( 'jutils' )
 	);
 	Assets::script_register(
+		'navigation',
+		'/dist/js/navigation.js',
+	);
+	Assets::script_register(
 		'animations',
 		'/dist/js/animations.js',
 	);
@@ -289,6 +294,7 @@ function scripts() {
 	wp_enqueue_style( 'fa6-free' );
 
 	wp_enqueue_script( 'jcore' );
+	wp_enqueue_script( 'navigation' );
 	wp_enqueue_script( 'animations' );
 	wp_enqueue_script( 'jUtils' );
 	wp_enqueue_script( 'fontSize' );

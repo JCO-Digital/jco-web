@@ -1,0 +1,83 @@
+{# Desktop navigation. Mobile still uses the #jcore-nav markup in navigation.twig. #}
+<nav id="jcore-desktop-nav" class="desktop-nav" aria-label="{{ __('Main navigation', 'jcore') }}" data-desktop-nav>
+	<div class="desktop-nav__bar">
+		<a class="desktop-nav__brand" href="{{ home }}" aria-label="{{ site.name }}">
+			{% include 'images/nav-logo.twig' %}
+		</a>
+
+		<div class="desktop-nav__actions">
+			<ul class="desktop-nav__menu">
+				{% for item in menu.primary.get_items %}
+					{% set has_dropdown = item.children is not empty %}
+					{% set dropdown_id = 'desktop-nav-dropdown-' ~ item.id %}
+					<li class="desktop-nav__item {{ item.class }}{% if has_dropdown %} has-dropdown{% endif %}" {% if has_dropdown %}data-nav-item{% endif %}>
+						{% if has_dropdown %}
+							<button type="button" class="desktop-nav__link" aria-expanded="false" aria-controls="{{ dropdown_id }}" data-nav-trigger>
+								{{ item.title }}
+							</button>
+							<div id="{{ dropdown_id }}" class="desktop-nav__dropdown" data-nav-dropdown>
+								<div class="desktop-nav__intro">
+									{% if item.link and item.link != '#' %}
+										<a class="desktop-nav__title" href="{{ item.link }}" target="{{ item.target }}">{{ item.title }}</a>
+									{% else %}
+										<p class="desktop-nav__title">{{ item.title }}</p>
+									{% endif %}
+
+									{% set description = nav_description(item) %}
+									{% if description %}
+										<p class="desktop-nav__description">{{ description }}</p>
+									{% endif %}
+
+									{% set featured = nav_featured_post(item) %}
+									{% if featured %}
+										<a class="desktop-nav__featured" href="{{ featured.link }}">
+											{% if featured.thumbnail %}
+												<img class="desktop-nav__featured-image" src="{{ featured.thumbnail.src('medium') }}" alt="" width="102" height="113" loading="lazy">
+											{% endif %}
+											<span class="desktop-nav__featured-title">{{ featured.title }}</span>
+										</a>
+									{% endif %}
+								</div>
+
+								<ul class="desktop-nav__sublinks">
+									{% for child in item.children %}
+										<li class="{{ child.class }}">
+											<a class="desktop-nav__sublink" href="{{ child.link }}" target="{{ child.target }}" {% if child.current %}aria-current="page"{% endif %}>
+												{{ child.title }}
+											</a>
+										</li>
+									{% endfor %}
+								</ul>
+							</div>
+						{% else %}
+							<a class="desktop-nav__link" href="{{ item.link }}" target="{{ item.target }}" {% if item.current %}aria-current="page"{% endif %}>
+								{{ item.title }}
+							</a>
+						{% endif %}
+					</li>
+				{% endfor %}
+			</ul>
+
+			{% if switcher is not empty %}
+				<div class="desktop-nav__lang has-dropdown" data-nav-item>
+					<button type="button" class="desktop-nav__link desktop-nav__lang-toggle" aria-expanded="false" aria-controls="desktop-nav-lang" aria-label="{{ __('Change language', 'jcore') }}" data-nav-trigger>
+						{% include 'images/globe.twig' %}
+						<span>{{ language|upper }}</span>
+					</button>
+					<ul id="desktop-nav-lang" class="desktop-nav__lang-list" data-nav-dropdown>
+						{% for lang in switcher %}
+							<li>
+								<a class="desktop-nav__link" href="{{ lang.url }}" hreflang="{{ lang.text }}" lang="{{ lang.text }}">{{ lang.text|upper }}</a>
+							</li>
+						{% endfor %}
+					</ul>
+				</div>
+			{% endif %}
+
+			{% set contact = menu.contact.get_items|first %}
+			{% if contact %}
+				<a class="desktop-nav__cta" href="{{ contact.link }}" target="{{ contact.target }}">{{ contact.title }}</a>
+			{% endif %}
+		</div>
+	</div>
+</nav>
