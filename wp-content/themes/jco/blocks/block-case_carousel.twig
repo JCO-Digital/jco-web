@@ -1,0 +1,26 @@
+{# Block: carousel of handpicked cases #}
+
+{% if query is not empty %}
+	<section id="block-{{ block.id }}" class="block align{{ block.align }} {{ block.className }}" data-case-carousel>
+		<div class="case-carousel-header">
+			{% if fields.title %}
+				<h2 class="wp-block-heading">{{ fields.title }}</h2>
+			{% endif %}
+			<div class="case-carousel-nav">
+				<button type="button" class="case-carousel-prev" aria-label="{{ __('Previous', 'jcore') }}" data-case-carousel-prev>
+					<i class="fa-regular fa-arrow-left" aria-hidden="true"></i>
+				</button>
+				<button type="button" class="case-carousel-next" aria-label="{{ __('Next', 'jcore') }}" data-case-carousel-next>
+					<i class="fa-regular fa-arrow-right" aria-hidden="true"></i>
+				</button>
+			</div>
+		</div>
+		<div class="case-carousel-track" data-case-carousel-track tabindex="0">
+			{% for post in query %}
+				{% include 'partials/tease.twig' with { nr: loop.index } %}
+			{% endfor %}
+		</div>
+	</section>
+{% elseif is_preview %}
+	<p>{{ __('Case carousel: choose cases in the block settings.', 'jcore') }}</p>
+{% endif %}

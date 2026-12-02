@@ -1,0 +1,125 @@
+/* The track bleeds past the viewport edge; clip (not hidden) so sticky elements keep working. */
+body:has(.block-case_carousel) {
+  overflow-x: clip;
+}
+
+.block-case_carousel {
+  /* Lets the cards size themselves from the block's width (cqi) instead of the wider, bleeding track. */
+  container-type: inline-size;
+
+  .case-carousel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: var(--wp--preset--spacing--fluid-medium);
+    margin-bottom: 60px;
+
+    /* Figma: 72px on desktop, scaled down on small screens. */
+    h2 {
+      margin: 0;
+      font-size: clamp(2.5rem, 5vw, 72px);
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+  }
+
+  .case-carousel-nav {
+    display: flex;
+    gap: 0.5rem;
+    margin-left: auto;
+
+    button {
+      width: 50px;
+      height: 50px;
+      border: 1px solid currentColor;
+      border-radius: 100%;
+      background: transparent;
+      color: inherit;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      cursor: pointer;
+      transition: opacity 0.2s, background-color 0.2s;
+
+      &:hover:not(:disabled) {
+        background-color: var(--wp--preset--color--brand);
+      }
+
+      &:disabled {
+        opacity: 0.3;
+        cursor: default;
+      }
+    }
+  }
+
+  &.is-static .case-carousel-nav {
+    display: none;
+  }
+
+  /*
+   * Cards share four rows (image, term, title, excerpt) via subgrid, so images line up at the bottom
+   * and every title and excerpt starts on the same line, whatever their lengths.
+   * The negative right margin stretches the track from the block's right edge to the viewport's,
+   * so the next card is cut off by the screen edge instead of the content column.
+   */
+  .case-carousel-track {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 85cqi;
+    grid-template-rows: repeat(4, auto);
+    column-gap: 2rem;
+    margin-right: calc(50% - 50vw);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media (width >= var(--breakpoint-sm)) {
+      grid-auto-columns: calc((100cqi - 2rem) / 2);
+    }
+
+    @media (width >= var(--breakpoint-lg)) {
+      grid-auto-columns: calc((100cqi - 2 * 2rem) / 3);
+    }
+  }
+
+  .tease {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    margin-bottom: 0;
+    scroll-snap-align: start;
+
+    .image-container {
+      align-self: end;
+    }
+
+    /* Lift the title link and the excerpt into the card grid so each gets its own shared row. */
+    .tease-content {
+      display: contents;
+    }
+  }
+
+  /*
+   * Image heights follow the Figma rhythm: tall, medium, short, tall (420px wide cards → 464 / 358 / 254 / 464px).
+   * !important beats the inline aspect-ratio the case tease sets from the thumbnail.
+   */
+  .tease:nth-child(4n + 1) .image-container,
+  .tease:nth-child(4n) .image-container {
+    aspect-ratio: 420 / 464 !important;
+  }
+
+  .tease:nth-child(4n + 2) .image-container {
+    aspect-ratio: 420 / 358 !important;
+  }
+
+  .tease:nth-child(4n + 3) .image-container {
+    aspect-ratio: 420 / 254 !important;
+  }
+}
