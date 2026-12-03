@@ -263,7 +263,8 @@
     display: flex;
     flex-direction: column;
     gap: 24px;
-    padding: 18px 0 0 73px !important;
+    /* Bottom padding adds space under the last item (27px panel padding + 27px + 1rem). */
+    padding: 18px 0 calc(27px + 1rem) 73px !important;
     border-left: 1px solid var(--desktop-nav-divider);
   }
 
