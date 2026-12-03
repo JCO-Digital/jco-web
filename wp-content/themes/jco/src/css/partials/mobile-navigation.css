@@ -1,0 +1,317 @@
+/* Mobile navigation (below the xl breakpoint). Desktop lives in desktop-navigation.css. */
+:root {
+  --mobile-nav-height: 68px;
+  --mobile-nav-gutter: 24px;
+  --mobile-nav-blur: 30px;
+}
+
+@media (width < var(--breakpoint-xl)) {
+  .mobile-nav {
+    position: fixed;
+    z-index: 20;
+    top: var(--wp-admin--admin-bar--height, 0px);
+    left: 0;
+    right: 0;
+    color: var(--desktop-nav-text);
+    font-family: var(--wp--preset--font-family--molitor);
+
+    /*
+     * One glass layer behind the bar and the open panel, so they read as a
+     * single sheet. It lives on a pseudo element so the blur is not clipped.
+     */
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: var(--desktop-nav-glass);
+      backdrop-filter: blur(var(--mobile-nav-blur));
+      -webkit-backdrop-filter: blur(var(--mobile-nav-blur));
+      transition:
+        border-radius 200ms,
+        box-shadow 200ms;
+    }
+
+    &.is-open::before {
+      border: var(--desktop-nav-border);
+      border-radius: 0 0 16px 16px;
+      box-shadow: var(--desktop-nav-shadow);
+    }
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    li {
+      margin: 0;
+      padding: 0;
+
+      &::before {
+        display: none;
+      }
+    }
+
+    a,
+    button {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* :where() keeps this reset from overriding the component padding below. */
+    :where(button) {
+      cursor: pointer;
+      font-family: inherit;
+      background: none;
+      border: 0;
+      padding: 0;
+    }
+  }
+
+  .mobile-nav__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--mobile-nav-height);
+    padding: 0 var(--mobile-nav-gutter);
+  }
+
+  .mobile-nav__brand {
+    display: block;
+    color: #000;
+
+    svg {
+      display: block;
+      width: 105px;
+      height: auto;
+    }
+  }
+
+  .mobile-nav__toggle {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 44px;
+  }
+
+  .mobile-nav__toggle-label {
+    font-family: var(--jcore-heading-font-family);
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 1.68px;
+    text-transform: uppercase;
+  }
+
+  /*
+   * Three bars that turn into an X. Each bar starts on a whole pixel (0, 7,
+   * 14) so all three are anti-aliased the same way and look equally thick.
+   */
+  .mobile-nav__toggle-icon {
+    position: relative;
+    width: 22px;
+    height: 16px;
+
+    &::before,
+    &::after,
+    span {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 1.5px;
+      background: currentColor;
+      transition:
+        transform 200ms,
+        opacity 200ms;
+    }
+
+    &::before {
+      top: 0;
+    }
+
+    span {
+      top: 7px;
+    }
+
+    &::after {
+      top: 14px;
+    }
+
+    .is-open & {
+      &::before {
+        transform: translateY(7px) rotate(45deg);
+      }
+
+      span {
+        opacity: 0;
+      }
+
+      &::after {
+        transform: translateY(-7px) rotate(-45deg);
+      }
+    }
+  }
+
+  .mobile-nav__panel {
+    display: none;
+    max-height: calc(
+      100dvh - var(--mobile-nav-height) -
+        var(--wp-admin--admin-bar--height, 0px)
+    );
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 5px var(--mobile-nav-gutter) 48px;
+
+    .is-open > & {
+      display: block;
+    }
+  }
+
+  .mobile-nav__item {
+    border-bottom: 1px solid var(--desktop-nav-divider);
+  }
+
+  .mobile-nav__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .mobile-nav__link {
+    flex: 1;
+    padding: 24px 0;
+    font-size: 22px;
+    line-height: 32px;
+    letter-spacing: 0.44px;
+    text-align: left;
+
+    &[aria-current="page"] {
+      text-decoration: underline;
+      text-underline-position: from-font;
+    }
+  }
+
+  /* 44px tap target; the 9px plus sits 32px from the screen edge. */
+  .mobile-nav__expand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-right: -10px;
+    flex-shrink: 0;
+  }
+
+  .mobile-nav__expand-icon {
+    position: relative;
+    width: 9px;
+    height: 9px;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      background: currentColor;
+    }
+
+    /* Horizontal bar. */
+    &::before {
+      left: 0;
+      right: 0;
+      top: calc(50% - 0.5px);
+      height: 1px;
+    }
+
+    /* Vertical bar, hidden when expanded so the plus becomes a minus. */
+    &::after {
+      top: 0;
+      bottom: 0;
+      left: calc(50% - 0.5px);
+      width: 1px;
+      transition: transform 200ms;
+    }
+
+    [aria-expanded="true"] > &::after {
+      transform: scaleY(0);
+    }
+  }
+
+  .mobile-nav__sublinks {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 0 48px 22px !important;
+
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  .mobile-nav__sublink {
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0.4px;
+
+    &[aria-current="page"] {
+      text-decoration: underline;
+      text-underline-position: from-font;
+    }
+  }
+
+  .mobile-nav__cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Full width on phones; capped at the design's 342px on wider screens. */
+    max-width: 342px;
+    min-height: 50px;
+    margin: 24px auto 0;
+    padding: 4px 16px;
+    border-radius: 8px;
+    background-color: var(--wp--preset--color--brand);
+    font-family: var(--wp--preset--font-family--albert-sans);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 32px;
+    text-transform: uppercase;
+    text-align: center;
+
+    &:hover {
+      background-color: var(--wp--preset--color--sunflower);
+    }
+  }
+
+  .mobile-nav__lang {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px !important;
+
+    li + li {
+      border-left: 1px solid currentColor;
+    }
+
+    a {
+      display: block;
+      padding: 0 24px;
+      font-size: 18px;
+      line-height: 32px;
+    }
+  }
+
+  /* Stop the page scrolling behind the open menu. */
+  html:has(.mobile-nav.is-open) {
+    overflow: hidden;
+  }
+}
+
+@media (width < var(--breakpoint-xl)) and (prefers-reduced-motion: reduce) {
+  .mobile-nav::before,
+  .mobile-nav__toggle-icon::before,
+  .mobile-nav__toggle-icon::after,
+  .mobile-nav__toggle-icon span,
+  .mobile-nav__expand-icon::after {
+    transition: none;
+  }
+}

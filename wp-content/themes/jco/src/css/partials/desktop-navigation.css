@@ -22,7 +22,7 @@
 }
 
 @media (width >= var(--breakpoint-xl)) {
-  #jcore-nav {
+  .mobile-nav {
     display: none;
   }
 

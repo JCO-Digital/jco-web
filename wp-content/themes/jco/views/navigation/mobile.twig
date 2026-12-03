@@ -1,0 +1,69 @@
+{# Mobile navigation (below the xl breakpoint). Desktop navigation lives in desktop.twig. #}
+{% set language_names = { fi: 'Suomeksi', sv: 'På svenska', en: 'In English' } %}
+<nav id="mobile-nav" class="mobile-nav" aria-label="{{ __('Main navigation', 'jcore') }}" data-mobile-nav>
+	<div class="mobile-nav__bar">
+		<a class="mobile-nav__brand" href="{{ home }}" aria-label="{{ site.name }}">
+			{% include 'images/nav-logo.twig' %}
+		</a>
+
+		<button type="button" class="mobile-nav__toggle" aria-expanded="false" aria-controls="mobile-nav-panel" data-mobile-nav-toggle>
+			<span class="mobile-nav__toggle-label">{{ __('Menu', 'jcore') }}</span>
+			<span class="mobile-nav__toggle-icon" aria-hidden="true"><span></span></span>
+		</button>
+	</div>
+
+	<div id="mobile-nav-panel" class="mobile-nav__panel" data-mobile-nav-panel>
+		<ul class="mobile-nav__menu">
+			{% for item in menu.primary.get_items %}
+				{% set has_children = item.children is not empty %}
+				{% set sub_id = 'mobile-nav-sub-' ~ item.id %}
+				<li class="mobile-nav__item {{ item.class }}" {% if has_children %}data-mobile-nav-item{% endif %}>
+					<div class="mobile-nav__row">
+						{% if item.link and item.link != '#' %}
+							<a class="mobile-nav__link" href="{{ item.link }}" target="{{ item.target }}" {% if item.current %}aria-current="page"{% endif %}>{{ item.title }}</a>
+						{% elseif has_children %}
+							<button type="button" class="mobile-nav__link" aria-expanded="false" aria-controls="{{ sub_id }}" data-mobile-nav-trigger>{{ item.title }}</button>
+						{% else %}
+							<span class="mobile-nav__link">{{ item.title }}</span>
+						{% endif %}
+
+						{% if has_children %}
+							<button type="button" class="mobile-nav__expand" aria-expanded="false" aria-controls="{{ sub_id }}" aria-label="{{ item.title }}: {{ __('show submenu', 'jcore') }}" data-mobile-nav-trigger>
+								<span class="mobile-nav__expand-icon" aria-hidden="true"></span>
+							</button>
+						{% endif %}
+					</div>
+
+					{# The featured post shown in the desktop dropdown is left out on mobile. #}
+					{% if has_children %}
+						<ul id="{{ sub_id }}" class="mobile-nav__sublinks" hidden>
+							{% for child in item.children %}
+								<li class="{{ child.class }}">
+									<a class="mobile-nav__sublink" href="{{ child.link }}" target="{{ child.target }}" {% if child.current %}aria-current="page"{% endif %}>{{ child.title }}</a>
+								</li>
+							{% endfor %}
+						</ul>
+					{% endif %}
+				</li>
+			{% endfor %}
+		</ul>
+
+		{% set contact = menu.contact.get_items|first %}
+		{% if contact %}
+			<a class="mobile-nav__cta" href="{{ contact.link }}" target="{{ contact.target }}">{{ contact.title }}</a>
+		{% endif %}
+
+		{% if switcher is not empty %}
+			<ul class="mobile-nav__lang">
+				{# Same order as the design: Swedish, English, Finnish. #}
+				{% for code in ['sv', 'en', 'fi'] %}
+					{% for lang in switcher|filter(l => l.text == code) %}
+						<li>
+							<a href="{{ lang.url }}" hreflang="{{ lang.text }}" lang="{{ lang.text }}">{{ language_names[lang.text] }}</a>
+						</li>
+					{% endfor %}
+				{% endfor %}
+			</ul>
+		{% endif %}
+	</div>
+</nav>

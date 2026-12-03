@@ -6,6 +6,7 @@
 @import "partials/footer.css";
 @import "partials/navigation.css";
 @import "partials/desktop-navigation.css";
+@import "partials/mobile-navigation.css";
 @import "partials/archive.css";
 @import "partials/single.css";
 @import "partials/tease.css";

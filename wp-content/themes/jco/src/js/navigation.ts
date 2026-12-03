@@ -52,8 +52,11 @@ function initDesktopNav(nav: HTMLElement) {
       if (event.pointerType === "mouse") scheduleClose();
     });
 
-    trigger.addEventListener("click", () => {
-      if (item.classList.contains(OPEN_CLASS)) {
+    trigger.addEventListener("click", (event) => {
+      // With a mouse, hover has already opened the panel: a click keeps it open
+      // instead of closing it. Touch and keyboard (Enter/Space) still toggle.
+      const isMouse = (event as PointerEvent).pointerType === "mouse";
+      if (item.classList.contains(OPEN_CLASS) && !isMouse) {
         closeAll();
       } else {
         open(item);
@@ -80,8 +83,77 @@ function initDesktopNav(nav: HTMLElement) {
   });
 }
 
+/*
+ * Mobile navigation: a menu button that opens the panel and +/- buttons that
+ * expand one submenu at a time. Escape closes the panel.
+ */
+function initMobileNav(nav: HTMLElement) {
+  const toggle = nav.querySelector<HTMLButtonElement>(
+    "[data-mobile-nav-toggle]",
+  );
+  if (!toggle) return;
+
+  const items = Array.from(
+    nav.querySelectorAll<HTMLElement>("[data-mobile-nav-item]"),
+  );
+
+  const setItemOpen = (item: HTMLElement, open: boolean) => {
+    item
+      .querySelectorAll<HTMLElement>("[data-mobile-nav-trigger]")
+      .forEach((trigger) =>
+        trigger.setAttribute("aria-expanded", String(open)),
+      );
+    const sub = item.querySelector<HTMLElement>(".mobile-nav__sublinks");
+    if (sub) sub.hidden = !open;
+  };
+
+  const setMenuOpen = (open: boolean) => {
+    nav.classList.toggle(OPEN_CLASS, open);
+    toggle.setAttribute("aria-expanded", String(open));
+    if (!open) items.forEach((item) => setItemOpen(item, false));
+  };
+
+  toggle.addEventListener("click", () =>
+    setMenuOpen(!nav.classList.contains(OPEN_CLASS)),
+  );
+
+  items.forEach((item) => {
+    item
+      .querySelectorAll<HTMLElement>("[data-mobile-nav-trigger]")
+      .forEach((trigger) =>
+        trigger.addEventListener("click", () => {
+          const open = trigger.getAttribute("aria-expanded") !== "true";
+          items.forEach((other) => setItemOpen(other, other === item && open));
+        }),
+      );
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !nav.classList.contains(OPEN_CLASS)) return;
+    setMenuOpen(false);
+    toggle.focus();
+  });
+
+  // Close when the layout switches to the desktop navigation.
+  const desktop = window.matchMedia("(min-width: 1280px)");
+  desktop.addEventListener("change", (event) => {
+    if (event.matches) setMenuOpen(false);
+  });
+}
+
+/*
+ * DOMContentLoaded can fire more than once (Cookiebot re-dispatches it), so
+ * each nav is only initialised once. Otherwise every click toggles twice.
+ */
+const initOnce = (selector: string, init: (nav: HTMLElement) => void) => {
+  document.querySelectorAll<HTMLElement>(selector).forEach((nav) => {
+    if (nav.dataset.navReady) return;
+    nav.dataset.navReady = "true";
+    init(nav);
+  });
+};
+
 window.addEventListener("DOMContentLoaded", () => {
-  document
-    .querySelectorAll<HTMLElement>("[data-desktop-nav]")
-    .forEach(initDesktopNav);
+  initOnce("[data-desktop-nav]", initDesktopNav);
+  initOnce("[data-mobile-nav]", initMobileNav);
 });
