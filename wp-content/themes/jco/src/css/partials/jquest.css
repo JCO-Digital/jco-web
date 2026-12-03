@@ -65,3 +65,12 @@
 
     }
 }
+/* The theme's purple list bullets (typography.css) shouldn't reach SuperQuest's option lists. */
+.jquest-app .jq-options li {
+    padding-left: 0;
+    margin-bottom: 0;
+
+    &::before {
+        content: none;
+    }
+}
