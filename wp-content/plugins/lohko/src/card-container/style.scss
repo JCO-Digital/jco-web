@@ -28,3 +28,70 @@
 		align-self: center;
 	}
 }
+
+/**
+ * Style "Checklist" (Figma "J-Co", the hosting features): white cards in
+ * tighter rows, each with a checkmark in a lavender circle and a short text
+ * beside it. The checkmark replaces the card's own icon; a background colour
+ * chosen for a card still applies.
+ */
+.wp-block-lohko-card-container.is-style-checklist {
+	row-gap: 1rem;
+
+	> .wp-block-lohko-card-item {
+		display: grid;
+		grid-template-columns: 2.25rem minmax(0, 1fr);
+		column-gap: 1.25rem;
+		align-content: center;
+		align-items: center;
+		min-height: 5.5rem;
+		padding: 1.25rem 1.5rem 1.25rem 1rem;
+
+		&:not(.has-background) {
+			background-color: var(--wp--preset--color--white, #fff);
+		}
+
+		position: relative;
+
+		// The checkmark: a lavender circle (::before, in the grid's first
+		// column) with the mark in purple on top of it (::after, drawn with
+		// the SVG as a mask so the colour is the theme's preset).
+		&::before {
+			content: "";
+			grid-row: 1 / span 2;
+			width: 2.25rem;
+			height: 2.25rem;
+			border-radius: 50%;
+			background-color: var(--wp--preset--color--lavender, #cbb5ff);
+		}
+
+		&::after {
+			content: "";
+			position: absolute;
+			top: 50%;
+			left: calc(1rem + (2.25rem - 1rem) / 2);
+			width: 1rem;
+			height: 0.75rem;
+			background-color: var(--wp--preset--color--purple, #844dd6);
+			mask: url(./check.svg) center / contain no-repeat;
+			transform: translateY(-50%);
+		}
+
+		.lohko-card-item__icon {
+			display: none;
+		}
+
+		.lohko-card-item__title,
+		.lohko-card-item__text {
+			grid-column: 2;
+		}
+
+		.lohko-card-item__title {
+			margin: 0;
+		}
+
+		.lohko-card-item__text {
+			line-height: 1.35;
+		}
+	}
+}

@@ -6,19 +6,44 @@
 	"title": "Cards",
 	"category": "widgets",
 	"icon": "grid-view",
-	"description": "A grid of cards: each has a Font Awesome icon, a title and a text on its own background colour. One column on phones, two on tablets, the chosen number (2–4) on desktop.",
-	"keywords": [ "cards", "boxes", "kortit", "nostot", "laatikot" ],
+	"description": "A grid of cards. Style Cards: each card has a Font Awesome icon, a title and a text on its own background colour. Style Checklist: white cards with a checkmark and a short text. One column on phones, two on tablets, the chosen number (2–4) on desktop.",
+	"keywords": [
+		"cards",
+		"boxes",
+		"kortit",
+		"nostot",
+		"laatikot",
+		"checklist",
+		"tarkistuslista",
+		"lista"
+	],
 	"attributes": {
 		"columns": {
 			"type": "number",
 			"default": 3
 		}
 	},
-	"allowedBlocks": [ "lohko/card-item" ],
+	"allowedBlocks": [
+		"lohko/card-item"
+	],
+	"styles": [
+		{
+			"name": "default",
+			"label": "Cards",
+			"isDefault": true
+		},
+		{
+			"name": "checklist",
+			"label": "Checklist"
+		}
+	],
 	"supports": {
 		"html": false,
 		"anchor": true,
-		"align": [ "wide", "full" ]
+		"align": [
+			"wide",
+			"full"
+		]
 	},
 	"textdomain": "lohko",
 	"editorScript": "file:./index.js",

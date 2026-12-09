@@ -101,7 +101,7 @@ export default function Edit( { attributes, setAttributes, isSelected } ) {
 						help={
 							<>
 								{ __(
-									'The icon’s classes, e.g. "fa-light fa-house-heart", or paste the whole <i> code from the icon’s page.',
+									'The icon’s classes, e.g. "fa-light fa-house-heart", or paste the whole <i> code from the icon’s page. In the Checklist style of the cards every card has a checkmark instead.',
 									'lohko'
 								) }{ ' ' }
 								<ExternalLink href="https://fontawesome.com/icons">

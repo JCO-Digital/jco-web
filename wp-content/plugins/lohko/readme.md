@@ -13,7 +13,7 @@ All blocks are registered under the `lohko/` namespace.
 | --- | --- | --- |
 | `lohko/accordions` | static | Interactivity API accordion container. |
 | `lohko/accordion-item` | static | A single accordion panel, only valid inside `lohko/accordions`. |
-| `lohko/card-container` | static | Grid of cards, 2–4 columns on desktop. |
+| `lohko/card-container` | static | Grid of cards, 2–4 columns on desktop. Styles: Cards (default) and Checklist (white cards with a checkmark and a short text). |
 | `lohko/card-item` | dynamic | A card: Font Awesome icon (classes, from the site's Font Awesome kit), optional title, text, own background colour; with a link the whole card is the link. Only inside `lohko/card-container`. |
 
 > The namespace is `lohko/`, not `jcore/`: WordPress strips `core-` when it turns
