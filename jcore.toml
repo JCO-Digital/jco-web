@@ -11,11 +11,11 @@ branch = "gintonic"
 pluginInstall = "remote"
 dbPrefix = "zpp_"
 dbExclude = ["relevanssi"]
-pluginExclude = ["minimal-coming-soon-maintenance-mode", "coming-soon", "hyperdb", "hyperdb-1-1"]
+pluginExclude = ["minimal-coming-soon-maintenance-mode", "coming-soon", "hyperdb", "hyperdb-1-1", "lohko"]
 pluginGit = []
 pluginLocal = ["loco-translate", "pattern-manager"]
 
 [branch-develop]
 remoteDomain = "jco.staging.bojaco.com"
 remoteHost = "jco@vanillastag.bojaco.com"
-replace = []
+replace = ["//jco.staging.bojaco.com|//jco.localhost"]

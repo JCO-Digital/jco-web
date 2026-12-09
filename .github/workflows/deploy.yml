@@ -26,6 +26,7 @@ jobs:
         vendor/:vendor/,
         wp-content/plugins/dynamic-archive/:wp-content/plugins/dynamic-archive/,
         wp-content/plugins/jcore-iit/:wp-content/plugins/jcore-iit/,
+        wp-content/plugins/lohko/:wp-content/plugins/lohko/,
         wp-content/mu-plugins/module-loader.php:wp-content/mu-plugins/
       slack_channel: CU8LPT03W
     secrets: inherit
@@ -41,6 +42,7 @@ jobs:
         vendor/:vendor/,
         wp-content/plugins/dynamic-archive/:wp-content/plugins/dynamic-archive/,
         wp-content/plugins/jcore-iit/:wp-content/plugins/jcore-iit/,
+        wp-content/plugins/lohko/:wp-content/plugins/lohko/,
         wp-content/mu-plugins/module-loader.php:wp-content/mu-plugins/
       slack_channel: CU8LPT03W
     secrets: inherit

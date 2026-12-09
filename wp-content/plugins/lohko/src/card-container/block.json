@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lohko/card-container",
+	"version": "0.1.0",
+	"title": "Cards",
+	"category": "widgets",
+	"icon": "grid-view",
+	"description": "A grid of cards: each has a Font Awesome icon, a title and a text on its own background colour. One column on phones, two on tablets, the chosen number (2–4) on desktop.",
+	"keywords": [ "cards", "boxes", "kortit", "nostot", "laatikot" ],
+	"attributes": {
+		"columns": {
+			"type": "number",
+			"default": 3
+		}
+	},
+	"allowedBlocks": [ "lohko/card-item" ],
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	},
+	"textdomain": "lohko",
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css"
+}

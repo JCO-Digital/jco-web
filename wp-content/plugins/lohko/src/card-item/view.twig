@@ -1,0 +1,13 @@
+<{{ tag }} {{ wrapper_attributes }}>
+	{% if icon %}
+		<span class="lohko-card-item__icon"{% if icon_style %} style="{{ icon_style }}"{% endif %}>
+			<i class="{{ icon }}" aria-hidden="true"></i>
+		</span>
+	{% endif %}
+	{% if title %}
+		<h3 class="lohko-card-item__title">{{ title }}</h3>
+	{% endif %}
+	{% if text %}
+		<p class="lohko-card-item__text">{{ text }}</p>
+	{% endif %}
+</{{ tag }}>

@@ -1,0 +1,30 @@
+@use "media";
+
+/**
+ * Cards: a grid of lohko/card-item blocks, all as tall as the tallest in
+ * their row. One column on phones, two from md, the chosen number (2–4)
+ * from lg.
+ */
+.wp-block-lohko-card-container {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 1.875rem;
+
+	@include media.breakpoint(md) {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	@include media.breakpoint(lg) {
+
+		@for $i from 2 through 4 {
+			&.columns-#{$i} {
+				grid-template-columns: repeat($i, minmax(0, 1fr));
+			}
+		}
+	}
+
+	// The editor's wrapper around the "add block" button.
+	> .block-list-appender {
+		align-self: center;
+	}
+}
