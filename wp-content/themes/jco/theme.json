@@ -70,6 +70,16 @@
           "color": "#DC3545",
           "name": "Failure",
           "slug": "failure"
+        },
+        {
+          "color": "#CBB5FF",
+          "name": "Lavender",
+          "slug": "lavender"
+        },
+        {
+          "color": "#FFE67E",
+          "name": "Butter",
+          "slug": "butter"
         }
       ],
       "gradients": [
@@ -210,27 +220,56 @@
         {
           "name": "H1",
           "slug": "heading-1",
-          "size": "84px"
+          "size": "56px",
+          "fluid": {
+            "min": "36px",
+            "max": "56px"
+          }
         },
         {
           "name": "H2",
           "slug": "heading-2",
-          "size": "56px"
+          "size": "44px",
+          "fluid": {
+            "min": "30px",
+            "max": "44px"
+          }
         },
         {
           "name": "H3",
           "slug": "heading-3",
-          "size": "40px"
+          "size": "32px",
+          "fluid": {
+            "min": "24px",
+            "max": "32px"
+          }
         },
         {
           "name": "H4",
           "slug": "heading-4",
-          "size": "32px"
+          "size": "28px",
+          "fluid": {
+            "min": "22px",
+            "max": "28px"
+          }
         },
         {
           "name": "H5",
           "slug": "heading-5",
-          "size": "24px"
+          "size": "24px",
+          "fluid": {
+            "min": "20px",
+            "max": "24px"
+          }
+        },
+        {
+          "name": "H6",
+          "slug": "heading-6",
+          "size": "20px",
+          "fluid": {
+            "min": "18px",
+            "max": "20px"
+          }
         },
         {
           "name": "Ingress",
@@ -291,11 +330,6 @@
           "fontSize": "var:preset|font-size|paragraph"
         }
       },
-      "core/heading": {
-        "typography": {
-          "fontSize": "var:preset|font-size|heading-2"
-        }
-      },
       "core/group": {
         "spacing": {
           "padding": {
@@ -314,9 +348,9 @@
         },
         "typography": {
           "fontSize": "var:preset|font-size|paragraph",
-          "fontFamily": "Molitor",
-          "textTransform": "uppercase",
-          "fontWeight": "700"
+          "fontFamily": "var:preset|font-family|albert-sans",
+          "textTransform": "none",
+          "fontWeight": "600"
         },
         "spacing": {
           "padding": {
@@ -341,7 +375,38 @@
     "elements": {
       "heading": {
         "typography": {
-          "fontFamily": "Molitor"
+          "fontFamily": "Molitor",
+          "fontWeight": "400"
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontSize": "var:preset|font-size|heading-1"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "var:preset|font-size|heading-2"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "var:preset|font-size|heading-3"
+        }
+      },
+      "h4": {
+        "typography": {
+          "fontSize": "var:preset|font-size|heading-4"
+        }
+      },
+      "h5": {
+        "typography": {
+          "fontSize": "var:preset|font-size|heading-5"
+        }
+      },
+      "h6": {
+        "typography": {
+          "fontSize": "var:preset|font-size|heading-6"
         }
       },
       "link": {

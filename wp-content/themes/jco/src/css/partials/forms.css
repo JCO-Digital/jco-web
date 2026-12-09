@@ -70,11 +70,10 @@ body {
         .gform_footer {
             input[type=submit] {
                 background:  var(--wp--preset--color--brand) !important;
-                font-size: var(--wp--custom--font--size--paragraph) !important;
+                font-size: var(--wp--preset--font-size--paragraph) !important;
                 color: var(--wp--preset--color--dark) !important;
-                text-transform: uppercase !important;
-                font-family: 'Molitor', sans-serif !important;
-                font-weight: 700 !important;
+                font-family: var(--jcore-font-family) !important;
+                font-weight: 600 !important;
                 box-shadow: 5px 5px 0px 0px var(--wp--preset--color--dark) !important;
                 padding: 0.5rem 1.5rem !important;
                 &:hover {

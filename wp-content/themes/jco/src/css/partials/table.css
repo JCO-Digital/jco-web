@@ -1,0 +1,91 @@
+/*
+ * Table block (core/table): yellow header row, white body, light grey lines
+ * between cells, no outer border, rounded outer corners.
+ */
+figure.wp-block-table {
+  --jcore-table-line: color-mix(
+    in srgb,
+    var(--wp--preset--color--dark) 10%,
+    transparent
+  );
+  --jcore-table-radius: 20px;
+
+  table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: var(--jcore-table-radius);
+    overflow: hidden;
+    background-color: var(--wp--preset--color--white);
+    font-size: var(--wp--preset--font-size--paragraph);
+  }
+
+  /* Core gives sections and cells a 1px/3px solid border; replace with inner lines only. */
+  thead,
+  tbody,
+  tfoot {
+    border: 0;
+  }
+
+  th,
+  td {
+    border: 0;
+    border-right: 1px solid var(--jcore-table-line);
+    border-bottom: 1px solid var(--jcore-table-line);
+    padding: 1.25rem 2rem;
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  tr > :last-child {
+    border-right: 0;
+  }
+
+  /* No line under the last row: the table's edge ends there. */
+  table > :last-child > tr:last-child > * {
+    border-bottom: 0;
+  }
+
+  /*
+   * Header row: a real <thead> (the block's "Header section" setting), or a
+   * first row of <th> cells in the body, as older tables have it.
+   */
+  thead th,
+  thead td,
+  table > :first-child > tr:first-child > th {
+    background-color: var(--wp--preset--color--brand);
+    color: var(--wp--preset--color--dark);
+    font-family: var(--jcore-heading-font-family);
+    font-weight: 400;
+    font-size: var(--wp--preset--font-size--heading-6);
+  }
+
+  /* First column of the body: the row's name. */
+  tbody tr > td:first-child {
+    font-weight: 600;
+  }
+
+  /* On phones, columns size to their content and words aren't split mid-word. */
+  @media (width < 768px) {
+    table.has-fixed-layout {
+      table-layout: auto;
+    }
+
+    /* Core's .has-fixed-layout cells use word-break: break-word, which splits words anywhere. */
+    th,
+    td,
+    .has-fixed-layout th,
+    .has-fixed-layout td {
+      padding: 1rem;
+      word-break: normal;
+      overflow-wrap: normal;
+      hyphens: auto;
+    }
+  }
+
+  .wp-element-caption {
+    margin-top: 1rem;
+    text-align: left;
+    font-size: var(--wp--preset--font-size--mini);
+    color: color-mix(in srgb, var(--wp--preset--color--dark) 70%, transparent);
+  }
+}

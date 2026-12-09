@@ -59,9 +59,8 @@
     justify-self: end;
   }
   .btnblack {
-    font-family: var(--wp--preset--font-family--molitor);
-    text-decoration: bold;
-    text-transform: uppercase;
+    font-family: var(--jcore-font-family);
+    font-weight: 600;
     color: var(--wp--preset--color--white);
     background-color: var(--wp--preset--color--dark);
     text-align: right;
@@ -71,8 +70,8 @@
     box-shadow: none;
   }
   .btnlilly {
-    font-family: var(--wp--preset--font-family--molitor);
-    text-transform: uppercase;
+    font-family: var(--jcore-font-family);
+    font-weight: 600;
     color: var(--wp--preset--color--dark);
     background-color: var(--wp--preset--color--lilly);
     text-align: left;

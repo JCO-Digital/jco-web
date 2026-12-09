@@ -73,11 +73,10 @@
   padding: 2rem 0;
   button {
     background: var(--wp--preset--color--brand);
-    font-size: var(--wp--custom--font--size--paragraph);
+    font-size: var(--wp--preset--font-size--paragraph);
     color: var(--wp--preset--color--dark);
-    text-transform: uppercase;
-    font-family: var(--jcore-heading-font-family);
-    font-weight: 700;
+    font-family: var(--jcore-font-family);
+    font-weight: 600;
     box-shadow: 5px 5px 0px 0px var(--wp--preset--color--dark);
     padding: 0.5rem 1.5rem;
     border-radius: 4px;

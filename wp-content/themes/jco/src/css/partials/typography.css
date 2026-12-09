@@ -7,8 +7,31 @@ p {
   letter-spacing: 0.2px;
 }
 
+/*
+ * Heading sizes: the theme.json presets. They're set here too, because
+ * Tailwind's base reset (h1–h6 { font-size: inherit }) in this stylesheet
+ * loads after WordPress's global styles and would otherwise win.
+ */
 h1 {
-  font-size: var(--wp--custom--font--size--heading-1);
+  font-size: var(--wp--preset--font-size--heading-1);
+}
+h2 {
+  font-size: var(--wp--preset--font-size--heading-2);
+}
+h3 {
+  font-size: var(--wp--preset--font-size--heading-3);
+}
+h4 {
+  font-size: var(--wp--preset--font-size--heading-4);
+}
+h5 {
+  font-size: var(--wp--preset--font-size--heading-5);
+}
+h6 {
+  font-size: var(--wp--preset--font-size--heading-6);
+}
+
+h1 {
   line-height: var(--wp--custom--line-height--xs);
 }
 
@@ -18,18 +41,9 @@ h3 {
 }
 
 h4,
-h4,
 h5,
 h6 {
   line-height: var(--wp--custom--line-height--md);
-}
-
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-size: var(--wp--custom--font--size--heading-2);
 }
 
 main {
