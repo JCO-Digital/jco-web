@@ -493,16 +493,16 @@
     },
     {
       "name": "jcore/ydin",
-      "version": "v3.8.0",
+      "version": "v3.8.1",
       "source": {
         "type": "git",
         "url": "https://github.com/JCO-Digital/jcore-ydin.git",
-        "reference": "7afb5da6e4c4685f7b1198c9ed39b80abbbb273c"
+        "reference": "17c4e25251b3618e64dcb273498f2b73cd2d6d1c"
       },
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/JCO-Digital/jcore-ydin/zipball/7afb5da6e4c4685f7b1198c9ed39b80abbbb273c",
-        "reference": "7afb5da6e4c4685f7b1198c9ed39b80abbbb273c",
+        "url": "https://api.github.com/repos/JCO-Digital/jcore-ydin/zipball/17c4e25251b3618e64dcb273498f2b73cd2d6d1c",
+        "reference": "17c4e25251b3618e64dcb273498f2b73cd2d6d1c",
         "shasum": ""
       },
       "require": {
@@ -537,9 +537,10 @@
       "description": "JCORE Ydin (JYDIN), the core module for JCORE",
       "support": {
         "issues": "https://github.com/JCO-Digital/jcore-ydin/issues",
-        "source": "https://github.com/JCO-Digital/jcore-ydin/tree/v3.8.0"
+        "source": "https://github.com/JCO-Digital/jcore-ydin/tree/v3.8.1"
       },
-      "time": "2025-05-02T12:38:21+00:00"
+      "time": "2026-09-07T14:07:16+00:00",
+      "published-time": "2026-09-07T14:08:09+00:00"
     },
     {
       "name": "jean85/pretty-package-versions",
@@ -4316,5 +4317,5 @@
   "platform-overrides": {
     "php": "8.2"
   },
-  "plugin-api-version": "2.9.0"
+  "plugin-api-version": "2.11.0"
 }
