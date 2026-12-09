@@ -1,15 +1,92 @@
-/* Yoast FAQ & Accordion Block Styling */
-.schema-faq,
+/*
+ * Yoast FAQ block (Figma "J-Co", the hosting FAQ): thin grey lines between
+ * the questions, a small "+" before each question ("−" when open), the
+ * question in the body font, and the answer indented under the question.
+ * src/js/yoast-faq.ts turns the questions into buttons and opens one answer
+ * at a time.
+ */
+.schema-faq {
+  --jcore-faq-line: color-mix(
+    in srgb,
+    var(--wp--preset--color--dark) 10%,
+    transparent
+  );
+  --jcore-faq-indent: 1.5rem;
+
+  border-top: 1px solid var(--jcore-faq-line);
+}
+
+.schema-faq-section {
+  border-bottom: 1px solid var(--jcore-faq-line);
+}
+
+.schema-faq-section .schema-faq-question {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 1.25rem 0 1.25rem var(--jcore-faq-indent);
+  border: 0;
+  background: none;
+  color: var(--wp--preset--color--dark);
+  font-family: var(--jcore-font-family);
+  font-size: var(--wp--preset--font-size--paragraph);
+  font-weight: 600;
+  line-height: var(--wp--custom--line-height--md);
+  text-align: left;
+  cursor: pointer;
+
+  strong {
+    font-weight: inherit;
+  }
+
+  &::before {
+    content: "+";
+    position: absolute;
+    left: 0;
+    top: 1.25rem;
+    width: 1em;
+    font-weight: 400;
+    text-align: left;
+  }
+
+  &.faq-q-open::before {
+    content: "−";
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentcolor;
+    outline-offset: 2px;
+  }
+}
+
+.schema-faq-section p.schema-faq-answer {
+  height: 0;
+  overflow: hidden;
+  margin: 0;
+  padding: 0 0 0 var(--jcore-faq-indent);
+  max-width: calc(48rem + var(--jcore-faq-indent));
+  font-size: var(--wp--preset--font-size--paragraph);
+  font-weight: 400;
+  line-height: var(--wp--custom--line-height--md);
+  transition:
+    height 0.3s ease-in-out,
+    margin 0.3s ease-in-out;
+
+  &.faq-a-open {
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Accordion block (the theme's ACF block, acf/accordion). */
 .block-accordion {
   border-top: 1px solid rgba(167, 130, 255, 0.25);
 }
 
-.schema-faq-section,
 .block-accordion .accordion-section {
   border-bottom: 1px solid rgba(167, 130, 255, 0.25);
 }
 
-.schema-faq-section .schema-faq-question,
 .block-accordion .accordion-title {
   font-family: var(--jcore-heading-font-family);
   font-size: var(--wp--preset--font-size--heading-4);
@@ -20,10 +97,6 @@
   position: relative;
   text-align: left;
   -webkit-touch-callout: none;
-  -webkit-user-select: none;
-  -khtml-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
   display: flex;
   width: 100%;
@@ -45,7 +118,6 @@
     justify-content: center;
   }
 
-  &.faq-q-open,
   &.accordion-open {
     &:after {
       content: "−";
@@ -53,7 +125,6 @@
   }
 }
 
-.schema-faq-section p.schema-faq-answer,
 .accordion-section .accordion-content {
   margin: 0;
   font-weight: 400;
@@ -62,19 +133,5 @@
 
   @media (width >= var(--breakpoint-md)) {
     max-width: 80%;
-  }
-}
-
-.schema-faq-section p.schema-faq-answer {
-  height: 0;
-  overflow: hidden;
-  margin: 0;
-  padding: 0;
-  transition:
-    height 0.3s ease-in-out,
-    margin 0.3s ease-in-out;
-
-  &.faq-a-open {
-    margin-bottom: 1rem;
   }
 }

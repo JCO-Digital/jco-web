@@ -1,37 +1,46 @@
-// Make YOAST FAQ block an accordion.
+// Make YOAST FAQ block an accordion: one answer open at a time.
 document.addEventListener("DOMContentLoaded", () => {
   const faqQuestions = document.querySelectorAll(
     ".schema-faq-section .schema-faq-question",
   );
 
-  faqQuestions.forEach((question) => {
+  faqQuestions.forEach((question, index) => {
     // Convert the question to a button element for accessibility.
     const button = document.createElement("button");
+    button.type = "button";
     button.className = question.className;
-    button.tabIndex = 0;
     button.innerHTML = question.innerHTML;
+    button.setAttribute("aria-expanded", "false");
+
+    const answer = question.nextElementSibling as HTMLElement | null;
+    if (answer) {
+      const section = question.closest(".schema-faq-section");
+      answer.id ||= `${section?.id || `faq-${index}`}-answer`;
+      button.setAttribute("aria-controls", answer.id);
+    }
+
     question.replaceWith(button);
 
-    // Add the click event listener. This will toggle the answer.
+    // Toggle this answer and close the others.
     button.addEventListener("click", () => {
-      const answer = button.nextElementSibling as HTMLElement | null;
       if (!answer) return;
-      const isVisible = answer.classList.contains("faq-a-open");
+      const isOpen = answer.classList.contains("faq-a-open");
 
-      const newFaqQuestions = document.querySelectorAll(
-        ".schema-faq-section .schema-faq-question",
-      );
-      newFaqQuestions.forEach((q) => {
-        const ans = q.nextElementSibling as HTMLElement | null;
-        if (ans) {
-          ans.classList.remove("faq-a-open");
-          ans.style.height = "0";
-        }
-        q.classList.remove("faq-q-open");
-      });
+      document
+        .querySelectorAll(".schema-faq-section .schema-faq-question")
+        .forEach((q) => {
+          const ans = q.nextElementSibling as HTMLElement | null;
+          if (ans) {
+            ans.classList.remove("faq-a-open");
+            ans.style.height = "0";
+          }
+          q.classList.remove("faq-q-open");
+          q.setAttribute("aria-expanded", "false");
+        });
 
-      if (!isVisible) {
+      if (!isOpen) {
         button.classList.add("faq-q-open");
+        button.setAttribute("aria-expanded", "true");
         answer.classList.add("faq-a-open");
         answer.style.height = `${answer.scrollHeight}px`;
       }
