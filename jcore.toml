@@ -10,6 +10,10 @@ replace = ["//jco.gb.bojaco.com|//jco.localhost"]
 branch = "gintonic"
 pluginInstall = "remote"
 dbPrefix = "zpp_"
+dbExclude = ["relevanssi"]
+pluginExclude = ["minimal-coming-soon-maintenance-mode", "coming-soon", "hyperdb", "hyperdb-1-1"]
+pluginGit = []
+pluginLocal = ["loco-translate", "pattern-manager"]
 
 [branch-develop]
 remoteDomain = "jco.staging.bojaco.com"
