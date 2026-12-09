@@ -82,10 +82,27 @@ figure.wp-block-table {
     }
   }
 
-  .wp-element-caption {
-    margin-top: 1rem;
-    text-align: left;
-    font-size: var(--wp--preset--font-size--mini);
-    color: color-mix(in srgb, var(--wp--preset--color--dark) 70%, transparent);
+}
+
+/*
+ * The note under a table: the table block's own caption, or a paragraph
+ * placed right after the table. Small and grey, starting where the cell
+ * text starts (the cells' left padding), clear of the rounded corner.
+ */
+figure.wp-block-table .wp-element-caption,
+figure.wp-block-table + p {
+  margin-top: 1rem;
+  padding-left: 2rem;
+  text-align: left;
+  font-size: var(--wp--preset--font-size--mini);
+  line-height: var(--wp--custom--line-height--md);
+  color: color-mix(in srgb, var(--wp--preset--color--dark) 55%, transparent);
+
+  a {
+    color: inherit;
+  }
+
+  @media (width < 768px) {
+    padding-left: 1rem;
   }
 }
