@@ -93,3 +93,8 @@
        min-height: 35dvh;
     }
 }
+/* Lower page hero: H1 only, ingress below the hero */
+.hero-low h1 {
+    margin: 0;
+    text-shadow: rgb(0, 0, 0, 0.15) 0 0 10px;
+}
