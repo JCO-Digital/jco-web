@@ -3,21 +3,15 @@
 }
 
 /*
- * Image captions: the caption sits in a white box under the image, and the
- * image and box share the rounded corners.
+ * Image captions: the caption is its own white box with rounded corners,
+ * a little below the image (which keeps all its rounded corners).
  */
-figure.wp-block-image:has(> figcaption) {
-  img {
-    border-radius: 10px 10px 0 0;
-  }
-
-  > figcaption.wp-element-caption {
-    margin: 0;
-    padding: 1rem 1.5rem;
-    border-radius: 0 0 10px 10px;
-    background-color: var(--wp--preset--color--white);
-    color: color-mix(in srgb, var(--wp--preset--color--dark) 70%, transparent);
-    font-size: var(--wp--preset--font-size--mini);
-    text-align: left;
-  }
+figure.wp-block-image > figcaption.wp-element-caption {
+  margin: 0.5rem 0 0;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  background-color: var(--wp--preset--color--white);
+  color: color-mix(in srgb, var(--wp--preset--color--dark) 70%, transparent);
+  font-size: var(--wp--preset--font-size--mini);
+  text-align: left;
 }
