@@ -8,8 +8,6 @@
     }
     background-color: var(--wp--preset--color--black);
     color: var(--wp--preset--color--white);
-    text-transform: uppercase;
-    font-weight: bold;
     margin-bottom: 1rem;
     text-align: left;
     padding: 0 20px 0 20px;
@@ -37,9 +35,6 @@
     grid-template-columns: 1fr 2fr 1fr;
     grid-gap: 1rem;
     justify-content: space-between;
-  }
-  .heading h2 {
-    text-transform: uppercase;
   }
   .data {
     padding-top: 0.75rem;
