@@ -98,6 +98,12 @@
     /* core shrinks it to the content with a custom content position; full width lets the wide group align */
     width: 100%;
 }
+/* 600px on desktop (set in the block), lower on mobile */
+.wp-block-cover.hero-low {
+    @media (width < var(--breakpoint-md)) {
+        min-height: 480px !important;
+    }
+}
 .hero-low h1 {
     margin: 0;
     text-shadow: rgb(0, 0, 0, 0.15) 0 0 10px;
