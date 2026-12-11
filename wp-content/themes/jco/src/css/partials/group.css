@@ -1,0 +1,45 @@
+/*
+ * Group style "Box" (is-style-box, includes/gutenberg.php): the design's
+ * "nostoboksi", a rounded box with generous padding. White unless the
+ * editor picks a background colour (e.g. Butter). Boxes right after each
+ * other get a small gap. Pattern: patterns/nostoboksi.php.
+ */
+.wp-block-group.is-style-box {
+  border-radius: 20px;
+  padding: 2rem 1.5rem;
+
+  &:not(.has-background) {
+    background-color: var(--wp--preset--color--white);
+  }
+
+  @media (width >= 768px) {
+    padding: 3.5rem 3.75rem;
+  }
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+.wp-block-group.is-style-box + .wp-block-group.is-style-box {
+  margin-top: 1.25rem;
+}
+
+/* Groups inside a box don't add the theme's default group padding. */
+.wp-block-group.is-style-box .wp-block-group {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* The text column of the Nostoboksi pattern: heading and text close together. */
+.wp-block-group.is-style-box .wp-block-heading + p {
+  margin-top: 0.5rem;
+}
+
+.wp-block-group.is-style-box p:last-child {
+  margin-bottom: 0;
+}
