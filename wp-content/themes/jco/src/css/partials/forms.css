@@ -23,7 +23,8 @@ body {
                 .ginput_container {
                     input[type=text], input[type=tel], input[type=email], select, textarea {
                         padding: 1.5rem 0.5rem;
-                        border: none;
+                        /* Darker beige than the Light background */
+                        border: 1px solid #D1CFCA;
                         /* Fields use the page background colour, not white */
                         background-color: var(--wp--preset--color--light);
                     }
