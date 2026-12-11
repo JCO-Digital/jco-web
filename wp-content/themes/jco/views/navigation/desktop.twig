@@ -1,4 +1,6 @@
 {# Desktop navigation (xl and up). Mobile navigation lives in mobile.twig. #}
+{# The language names as in the mobile menu: the closed toggle shows the code (FI), the dropdown the names. #}
+{% set language_names = { fi: 'Suomeksi', sv: 'På svenska', en: 'In English' } %}
 <nav id="jcore-desktop-nav" class="desktop-nav" aria-label="{{ __('Main navigation', 'jcore') }}" data-desktop-nav>
 	<div class="desktop-nav__bar">
 		<a class="desktop-nav__brand" href="{{ home }}" aria-label="{{ site.name }}">
@@ -65,10 +67,13 @@
 						<span>{{ language|upper }}</span>
 					</button>
 					<ul id="desktop-nav-lang" class="desktop-nav__lang-list" data-nav-dropdown>
-						{% for lang in switcher %}
-							<li>
-								<a class="desktop-nav__link" href="{{ lang.url }}" hreflang="{{ lang.text }}" lang="{{ lang.text }}">{{ lang.text|upper }}</a>
-							</li>
+						{# Same order as the mobile menu: Swedish, English, Finnish. #}
+						{% for code in ['sv', 'en', 'fi'] %}
+							{% for lang in switcher|filter(l => l.text == code) %}
+								<li>
+									<a class="desktop-nav__link" href="{{ lang.url }}" hreflang="{{ lang.text }}" lang="{{ lang.text }}">{{ language_names[lang.text] ?? lang.text|upper }}</a>
+								</li>
+							{% endfor %}
 						{% endfor %}
 					</ul>
 				</div>
