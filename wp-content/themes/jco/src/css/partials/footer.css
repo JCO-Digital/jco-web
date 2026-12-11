@@ -2,7 +2,8 @@ footer {
   background-color: var(--wp--preset--color--dark);
   
   .footer-main {
-    padding: 4.5rem 2rem 2rem 2rem;
+    /* No side padding: the columns line up with the wide content and the nav logo. */
+    padding: 4.5rem 0 2rem;
 
     @media (width >= var(--breakpoint-md)) {
       display: grid;
