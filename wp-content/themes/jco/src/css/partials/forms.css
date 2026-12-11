@@ -70,8 +70,12 @@ body {
             }
         }
         .gform_footer {
-            input[type=submit] {
+            /* Same as the default core button: brand yellow, black shadow */
+            input[type=submit], button[type=submit] {
                 background:  var(--wp--preset--color--brand) !important;
+                border: none !important;
+                border-radius: 4px !important;
+                line-height: 1.5 !important;
                 font-size: var(--wp--preset--font-size--paragraph) !important;
                 color: var(--wp--preset--color--dark) !important;
                 font-family: var(--jcore-font-family) !important;
