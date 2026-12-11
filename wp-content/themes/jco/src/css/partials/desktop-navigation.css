@@ -35,7 +35,8 @@
     );
     left: var(--desktop-nav-offset-x);
     right: var(--desktop-nav-offset-x);
-    max-width: 1380px;
+    /* The logo (32px bar padding) lines up with Gutenberg wide content. */
+    max-width: calc(var(--wp--style--global--wide-size) + 64px);
     margin-inline: auto;
     color: var(--desktop-nav-text);
     font-family: var(--wp--preset--font-family--molitor);
@@ -70,7 +71,7 @@
     justify-content: space-between;
     gap: 32px;
     height: var(--desktop-nav-height);
-    padding: 0 26px 0 32px;
+    padding: 0 32px;
 
     /*
      * The glass lives on a pseudo element: an element with backdrop-filter
