@@ -316,3 +316,5 @@ HTML;
 <?php echo $jco_spacer; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static block markup. ?>
 
 <!-- wp:pattern {"slug":"jcore/contact-monica"} /-->
+
+<?php echo $jco_spacer; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static block markup. ?>

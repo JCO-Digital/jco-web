@@ -2,7 +2,7 @@
 /**
  * Title: Contact Monica
  * Slug: jcore/contact-monica
- * Description: Full-width butter section: "Kiinnostuitko? Ota yhteyttä!", Monica's photo and contact details with a calendar link, and the contact form.
+ * Description: Wide white box: "Kiinnostuitko? Ota yhteyttä!", Monica's photo and contact details with a calendar link, and the contact form.
  * Categories: featured
  * Keywords: contact, form, monica, yhteystiedot, ota yhteyttä
  * Viewport Width: 1280
@@ -11,12 +11,12 @@
 
 $monica_image = wp_get_upload_dir()['baseurl'] . '/2024/10/Monica_2a.png';
 ?>
-<!-- wp:group {"align":"full","className":"forms-reusable","style":{"spacing":{"padding":{"top":"var:preset|spacing|fluid-large","bottom":"var:preset|spacing|fluid-large"}}},"backgroundColor":"butter","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull forms-reusable has-butter-background-color has-background" style="padding-top:var(--wp--preset--spacing--fluid-large);padding-bottom:var(--wp--preset--spacing--fluid-large)"><!-- wp:heading {"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|fluid-small","bottom":"var:preset|spacing|fluid-small"}}}} -->
+<!-- wp:group {"align":"wide","className":"forms-reusable is-style-box","style":{"spacing":{"padding":{"top":"var:preset|spacing|fluid-small","bottom":"var:preset|spacing|fluid-small"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignwide forms-reusable is-style-box has-white-background-color has-background" style="padding-top:var(--wp--preset--spacing--fluid-small);padding-bottom:var(--wp--preset--spacing--fluid-small)"><!-- wp:heading {"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|fluid-small","bottom":"var:preset|spacing|fluid-small"}}}} -->
 <h2 class="wp-block-heading alignwide" style="padding-top:var(--wp--preset--spacing--fluid-small);padding-bottom:var(--wp--preset--spacing--fluid-small)">Kiinnostuitko<mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-lilly-color">?</mark> Ota yhteyttä!</h2>
 <!-- /wp:heading -->
 
-<!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"0","bottom":"0"}}},"layout":{"type":"grid","columnCount":null,"minimumColumnWidth":"180px"}} -->
+<!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"0","bottom":"0"}}},"layout":{"type":"grid","columnCount":null,"minimumColumnWidth":"145px"}} -->
 <div class="wp-block-group alignwide" style="padding-top:0;padding-bottom:0"><!-- wp:group {"style":{"layout":{"rowSpan":1,"columnSpan":3},"spacing":{"padding":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="padding-top:0;padding-bottom:0"><!-- wp:image {"lightbox":{"enabled":false},"id":8159,"width":"225px","sizeSlug":"full","linkDestination":"none","className":"forms-img","style":{"layout":{"columnSpan":1,"rowSpan":1}}} -->
 <figure class="wp-block-image size-full is-resized forms-img"><img src="<?php echo esc_url( $monica_image ); ?>" alt="Monica Javanainen" class="wp-image-8159" style="width:225px;height:auto"/></figure>
@@ -37,7 +37,7 @@ $monica_image = wp_get_upload_dir()['baseurl'] . '/2024/10/Monica_2a.png';
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"layout":{"rowSpan":1,"columnSpan":3},"spacing":{"padding":{"top":"0","bottom":"0"},"margin":{"top":"var:preset|spacing|fluid-large","bottom":"var:preset|spacing|fluid-large"}}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"style":{"layout":{"rowSpan":1,"columnSpan":4},"spacing":{"padding":{"top":"0","bottom":"0"},"margin":{"top":"var:preset|spacing|fluid-large","bottom":"var:preset|spacing|fluid-large"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--fluid-large);margin-bottom:var(--wp--preset--spacing--fluid-large);padding-top:0;padding-bottom:0"><!-- wp:heading {"fontSize":"heading-5"} -->
 <h2 class="wp-block-heading has-heading-5-font-size"><strong>Ota yhteyttä</strong></h2>
 <!-- /wp:heading -->
