@@ -3,7 +3,7 @@
 	"apiVersion": 3,
 	"name": "lohko/accordions",
 	"version": "0.1.0",
-	"title": "Accordions",
+	"title": "Accordions (Lohko)",
 	"category": "widgets",
 	"icon": "text-page",
 	"description": "Accordion items; one open at a time. Optionally the first item is open when the page loads. The Compact style has a smaller title and a thin chevron.",
