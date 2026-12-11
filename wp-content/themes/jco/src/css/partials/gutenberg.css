@@ -1,6 +1,6 @@
-/* Heading */
+/* Heading: some air between a heading and the text under it (design: ~24px). */
 .wp-block-heading {
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
 }
 
 /* Cover */
