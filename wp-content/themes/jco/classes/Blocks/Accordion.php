@@ -30,6 +30,16 @@ class Accordion extends Block {
 	 * @var string
 	 */
 	protected static string $description = 'Accordion for use in pages';
+
+	/**
+	 * The editor title: "(ACF)" tells it apart from Lohko's "Accordions (Lohko)"
+	 * and the Yoast FAQ. Only the title; the block name stays acf/accordion.
+	 *
+	 * @return string
+	 */
+	public static function get_block_title(): string {
+		return 'Accordion (ACF)';
+	}
 	/**
 	 * Keywords for the block, useful for making the block easily searchable
 	 *
