@@ -24,6 +24,8 @@ body {
                     input[type=text], input[type=tel], input[type=email], select, textarea {
                         padding: 1.5rem 0.5rem;
                         border: none;
+                        /* Fields use the page background colour, not white */
+                        background-color: var(--wp--preset--color--light);
                     }
                 }
                 .gfield_label {
