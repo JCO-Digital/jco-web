@@ -312,3 +312,7 @@ HTML;
 <!-- wp:image {"sizeSlug":"large"} -->
 <figure class="wp-block-image size-large"><img src="<?php echo esc_url( $jco_image ); ?>" alt=""/><figcaption class="wp-element-caption">Kuvateksti: kerro lyhyesti, mitä kuvassa on.</figcaption></figure>
 <!-- /wp:image -->
+
+<?php echo $jco_spacer; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static block markup. ?>
+
+<!-- wp:pattern {"slug":"jcore/contact-monica"} /-->
