@@ -17,6 +17,7 @@
   font-weight: 600;
   text-transform: none;
   text-decoration: none;
+  text-align: left;
 }
 
 .wp-block-buttons .wp-block-button.is-style-link-arrow .wp-block-button__link {

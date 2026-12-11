@@ -23,6 +23,10 @@
 		"imageRight": {
 			"type": "boolean",
 			"default": false
+		},
+		"align": {
+			"type": "string",
+			"default": "wide"
 		}
 	},
 	"supports": {

@@ -46,7 +46,9 @@
 	isolation: isolate;
 
 	@include media.breakpoint(lg) {
-		// Square, or as tall as the text box when that is taller.
+		// Square, or as tall as the text box when that is taller. The width
+		// is the column's, so a stretched height doesn't widen it.
+		width: 100%;
 		aspect-ratio: 1;
 		align-self: stretch;
 	}
