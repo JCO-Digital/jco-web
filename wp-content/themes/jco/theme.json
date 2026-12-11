@@ -77,6 +77,11 @@
           "slug": "lavender"
         },
         {
+          "color": "#E7DDF7",
+          "name": "Light lavender",
+          "slug": "light-lavender"
+        },
+        {
           "color": "#FFE67E",
           "name": "Butter",
           "slug": "butter"

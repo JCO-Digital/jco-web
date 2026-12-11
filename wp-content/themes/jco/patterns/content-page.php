@@ -138,7 +138,7 @@ HTML;
 
 <!-- wp:lohko/card-item {"icon":"fa-light fa-grid-2-plus","iconColor":"white","title":"Kehitys,","text":"vie sivustoa eteenpäin: sisältömuutokset, uudet ominaisuudet ja hakukone- ja AI-optimointi J&Co Digitalin tiimiltä.","backgroundColor":"lavender"} /-->
 
-<!-- wp:lohko/card-item {"icon":"fa-light fa-house-heart","iconColor":"purple","text":"<strong>Hosting</strong> pitää sivuston turvassa: palvelin, valvonta ja tietoturvapäivitykset.","backgroundColor":"lavender"} /-->
+<!-- wp:lohko/card-item {"icon":"fa-light fa-house-heart","iconColor":"purple","text":"<strong>Hosting</strong> pitää sivuston turvassa: palvelin, valvonta ja tietoturvapäivitykset.","backgroundColor":"light-lavender"} /-->
 
 <!-- wp:lohko/card-item {"icon":"fa-light fa-hands-holding-heart","text":"<strong>Ylläpito</strong> pitää sivuston ajan tasalla: WordPressin, teeman ja lisäosien versiopäivitykset testataan ja asennetaan kuukausittain.","backgroundColor":"purple","textColor":"white"} /-->
 
@@ -152,13 +152,13 @@ HTML;
 <!-- /wp:heading -->
 
 <!-- wp:lohko/card-container {"columns":2} -->
-<div class="wp-block-lohko-card-container columns-2"><!-- wp:lohko/card-item {"icon":"fa-light fa-house-heart","iconColor":"purple","title":"Hosting","text":"Pitää sivuston turvassa: palvelin, valvonta ja tietoturvapäivitykset.","backgroundColor":"lavender"} /-->
+<div class="wp-block-lohko-card-container columns-2"><!-- wp:lohko/card-item {"icon":"fa-light fa-house-heart","iconColor":"purple","title":"Hosting","text":"Pitää sivuston turvassa: palvelin, valvonta ja tietoturvapäivitykset.","backgroundColor":"light-lavender"} /-->
 
-<!-- wp:lohko/card-item {"icon":"fa-light fa-hands-holding-heart","iconColor":"purple","title":"Ylläpito","text":"Pitää sivuston ajan tasalla: WordPressin, teeman ja lisäosien versiopäivitykset testataan ja asennetaan kuukausittain.","backgroundColor":"lavender"} /-->
+<!-- wp:lohko/card-item {"icon":"fa-light fa-hands-holding-heart","iconColor":"purple","title":"Ylläpito","text":"Pitää sivuston ajan tasalla: WordPressin, teeman ja lisäosien versiopäivitykset testataan ja asennetaan kuukausittain.","backgroundColor":"light-lavender"} /-->
 
-<!-- wp:lohko/card-item {"icon":"fa-light fa-grid-2-plus","iconColor":"purple","title":"Kehitys","text":"Vie sivustoa eteenpäin: sisältömuutokset, uudet ominaisuudet ja hakukone- ja AI-optimointi J&Co Digitalin tiimiltä.","backgroundColor":"lavender"} /-->
+<!-- wp:lohko/card-item {"icon":"fa-light fa-grid-2-plus","iconColor":"purple","title":"Kehitys","text":"Vie sivustoa eteenpäin: sisältömuutokset, uudet ominaisuudet ja hakukone- ja AI-optimointi J&Co Digitalin tiimiltä.","backgroundColor":"light-lavender"} /-->
 
-<!-- wp:lohko/card-item {"icon":"fa-light fa-headset","iconColor":"purple","title":"Tuki","text":"Auttaa, kun tarvitset: henkilökohtainen tuki asiantuntijalta suomeksi, ei tikettijonoja.","backgroundColor":"lavender"} /--></div>
+<!-- wp:lohko/card-item {"icon":"fa-light fa-headset","iconColor":"purple","title":"Tuki","text":"Auttaa, kun tarvitset: henkilökohtainen tuki asiantuntijalta suomeksi, ei tikettijonoja.","backgroundColor":"light-lavender"} /--></div>
 <!-- /wp:lohko/card-container -->
 
 <?php echo $jco_spacer; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static block markup. ?>
