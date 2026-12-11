@@ -3,6 +3,15 @@
   margin-bottom: 1.5rem;
 }
 
+/*
+ * A heading that follows text starts a new part of the content: more air
+ * above it (design: ~56px). The first heading of a section follows a spacer,
+ * so it isn't affected.
+ */
+:where(p, ul, ol, .wp-block-buttons, .wp-block-table, .wp-block-image) + .wp-block-heading {
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+}
+
 /* Cover */
 .wp-block-cover {
   margin-bottom: 1rem;
