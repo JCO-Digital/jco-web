@@ -290,7 +290,7 @@
     translate: -50% 0;
     min-width: 100%;
     padding: 8px 16px !important;
-    text-align: center;
+    text-align: left;
     white-space: nowrap;
   }
 }
