@@ -1,0 +1,24 @@
+/*
+ * The navigation is fixed and floats over the top of the page. A cover hero
+ * is meant to run underneath it, but any other page (no hero, archives,
+ * single posts, search, 404) would start under the nav, so push it down by
+ * the nav's height plus some air.
+ */
+#main {
+  --page-offset-top: calc(
+    var(--mobile-nav-height) + var(--wp--preset--spacing--fluid-medium)
+  );
+  padding-top: var(--page-offset-top);
+
+  @media (width >= var(--breakpoint-xl)) {
+    --page-offset-top: calc(
+      var(--desktop-nav-offset-y) + var(--desktop-nav-height) +
+        var(--wp--preset--spacing--fluid-medium)
+    );
+  }
+}
+
+/* Pages that start with a cover hero keep it right at the top. */
+#main:has(> .wp-block-cover:first-child) {
+  padding-top: 0;
+}
