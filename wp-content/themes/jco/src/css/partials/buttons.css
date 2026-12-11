@@ -1,0 +1,37 @@
+/*
+ * Button styles registered in includes/gutenberg.php.
+ *
+ * "Link with arrow" (is-style-link-arrow): the design's text link, purple
+ * Albert Sans 600 with an arrow after it, no box, no shadow.
+ */
+.wp-block-buttons .wp-block-button.is-style-link-arrow .wp-block-button__link,
+.wp-block-buttons .wp-block-button.is-style-link-arrow:hover .wp-block-button__link {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--wp--preset--color--purple);
+  font-family: var(--jcore-font-family);
+  font-size: var(--wp--preset--font-size--paragraph);
+  font-weight: 600;
+  text-transform: none;
+  text-decoration: none;
+}
+
+.wp-block-buttons .wp-block-button.is-style-link-arrow .wp-block-button__link {
+  &::after {
+    content: "\2009→";
+  }
+
+  &:hover {
+    color: var(--wp--preset--color--aubergine);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentcolor;
+    outline-offset: 3px;
+  }
+}

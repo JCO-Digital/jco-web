@@ -1,0 +1,97 @@
+@use "media";
+
+/**
+ * Image and text (Figma "J-Co", "Paketit ja hinnat"): an image with rounded
+ * corners beside a white text box, 40/60, the text centred vertically. The
+ * image is square unless the text is taller, then it grows with the box.
+ * "Image on the right" (.is-image-right) swaps the sides from lg up; on
+ * phones and tablets the image is always first, so several blocks in a row
+ * read image, text, image, text.
+ */
+.wp-block-lohko-image-text {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 1.25rem;
+
+	& + & {
+		margin-top: 2.5rem;
+	}
+
+	@include media.breakpoint(lg) {
+		grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+		gap: 1.875rem;
+
+		&.is-image-right {
+			grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+
+			.lohko-image-text__image {
+				grid-column: 2;
+				grid-row: 1;
+			}
+
+			.lohko-image-text__content {
+				grid-column: 1;
+				grid-row: 1;
+			}
+		}
+	}
+}
+
+.lohko-image-text__image {
+	position: relative;
+	overflow: hidden;
+	aspect-ratio: 4 / 3;
+	border-radius: 20px;
+	background: color-mix(in srgb, var(--wp--preset--color--dark, #151515) 6%, transparent);
+	isolation: isolate;
+
+	@include media.breakpoint(lg) {
+		// Square, or as tall as the text box when that is taller.
+		aspect-ratio: 1;
+		align-self: stretch;
+	}
+
+	img {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+	// The editor's "select image" placeholder fills the box.
+	.components-placeholder {
+		position: absolute;
+		inset: 0;
+		min-height: 0;
+	}
+}
+
+.lohko-image-text__content {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 2.5rem 1.5rem;
+	border-radius: 20px;
+	background-color: var(--wp--preset--color--white, #fff);
+
+	@include media.breakpoint(md) {
+		padding: 3rem;
+	}
+
+	@include media.breakpoint(lg) {
+		padding: 4rem 5rem;
+	}
+
+	> :first-child {
+		margin-top: 0;
+	}
+
+	> :last-child {
+		margin-bottom: 0;
+	}
+
+	.wp-block-buttons {
+		margin-top: 1.5rem;
+	}
+}

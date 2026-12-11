@@ -21,6 +21,7 @@ defined( 'ABSPATH' ) || exit;
 
 require_once __DIR__ . '/includes/timber.php';
 require_once __DIR__ . '/includes/faq-schema.php';
+require_once __DIR__ . '/includes/images.php';
 
 const BLOCK_DIR = __DIR__ . '/build';
 
@@ -149,3 +150,18 @@ function set_script_translations(): void {
 	}
 }
 
+add_filter( 'jcore_silta_block_references', __NAMESPACE__ . '\\silta_block_references' );
+
+/**
+ * The post and media IDs Lohko blocks store, so JCORE Silta rewrites them
+ * when content moves to another site.
+ *
+ * @param array $paths Attribute paths by block name.
+ *
+ * @return array
+ */
+function silta_block_references( array $paths ): array {
+	$paths['lohko/image-text'] = array( 'imageId' => 'post' );
+
+	return $paths;
+}

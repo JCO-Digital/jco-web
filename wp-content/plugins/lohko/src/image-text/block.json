@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lohko/image-text",
+	"version": "0.1.0",
+	"title": "Image and text",
+	"category": "widgets",
+	"icon": "align-pull-left",
+	"description": "An image (40 %) beside a white text box (60 %), the text centred vertically. The image can be on the left or the right. On phones the image is always above the text, so several of these in a row read image, text, image, text.",
+	"keywords": [ "image", "text", "media", "kuva", "teksti", "nosto" ],
+	"attributes": {
+		"imageId": {
+			"type": "number",
+			"default": 0
+		},
+		"focalPoint": {
+			"type": "object",
+			"default": {
+				"x": 0.5,
+				"y": 0.5
+			}
+		},
+		"imageRight": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	},
+	"textdomain": "lohko",
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}
