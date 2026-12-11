@@ -12,6 +12,37 @@
   margin-top: clamp(2rem, 4vw, 3.5rem);
 }
 
+/*
+ * Space under blocks. The theme has no block gap (theme.json blockGap: null)
+ * and Tailwind's reset zeroes margins, so only paragraphs and headings had any.
+ * Not under the last block of a container, and not before a spacer: the spacer
+ * sets that space itself.
+ */
+.wp-block-list:not(:last-child) {
+  margin-bottom: 1rem;
+}
+
+:where(
+    .wp-block-buttons,
+    .wp-block-table,
+    .wp-block-lohko-card-container,
+    .wp-block-yoast-faq-block,
+    .wp-block-lohko-image-text,
+    .wp-block-group.is-style-box
+  ):not(:last-child):not(:has(+ .wp-block-gridible-responsive-spacer)) {
+  margin-bottom: 1.5rem;
+}
+
+/* Pairs that sit closer together: table + its footnote, box + box. */
+figure.wp-block-table:not(:last-child):has(+ p),
+.wp-block-group.is-style-box:has(+ .wp-block-group.is-style-box) {
+  margin-bottom: 0;
+}
+
+.wp-block-separator {
+  margin-block: 3rem 1.5rem;
+}
+
 /* Cover */
 .wp-block-cover {
   margin-bottom: 1rem;
