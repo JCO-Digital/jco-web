@@ -85,46 +85,28 @@
 <!-- wp:acf/post-grid {"name":"acf/post-grid","data":{"posts_to_show":["5484","5356","5289"],"_posts_to_show":"field_5e15c2603187a","custom_columns":"0","_custom_columns":"field_5e15c2603187a_custom_columns","columns":"3","_columns":"field_5e15c26031877c"},"align":"wide","mode":"edit"} /--></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"full","className":"forms-reusable","style":{"spacing":{"padding":{"top":"var:preset|spacing|fluid-large","bottom":"var:preset|spacing|fluid-large"}}},"backgroundColor":"brand","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull forms-reusable has-brand-background-color has-background" style="padding-top:var(--wp--preset--spacing--fluid-large);padding-bottom:var(--wp--preset--spacing--fluid-large)"><!-- wp:heading {"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|fluid-medium","bottom":"var:preset|spacing|fluid-medium"}}}} -->
-<h2 class="wp-block-heading alignwide" style="padding-top:var(--wp--preset--spacing--fluid-medium);padding-bottom:var(--wp--preset--spacing--fluid-medium)"><strong>FÅNGADE VI DITT INTRESSE<mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-lilly-color">?</mark> </strong>HÖR AV DIG.</h2>
-<!-- /wp:heading -->
+<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
+<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
+<!-- /wp:gridible/responsive-spacer -->
 
-<!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"0","bottom":"0"}}},"layout":{"type":"grid","columnCount":null,"minimumColumnWidth":"180px"}} -->
-<div class="wp-block-group alignwide" style="padding-top:0;padding-bottom:0"><!-- wp:group {"style":{"layout":{"rowSpan":"1","columnSpan":"3"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:image {"lightbox":{"enabled":false},"id":5631,"width":"225px","sizeSlug":"full","linkDestination":"none","className":"forms-img","style":{"layout":{"columnSpan":1,"rowSpan":"1"}}} -->
-<figure class="wp-block-image size-full is-resized forms-img"><img src="/wp-content/uploads/2024/09/monica-javanainen-jco.png" alt="" class="wp-image-5631" style="width:225px"/></figure>
-<!-- /wp:image -->
+<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
+<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
+<!-- /wp:gridible/responsive-spacer -->
 
-<!-- wp:heading {"style":{"spacing":{"margin":{"top":"var:preset|spacing|fluid-medium"}}},"level":3,"fontSize":"heading-5"} -->
-<h3 class="wp-block-heading has-heading-5-font-size" style="margin-top:var(--wp--preset--spacing--fluid-medium)">Monica Javanainen</h3>
-<!-- /wp:heading -->
+<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
+<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
+<!-- /wp:gridible/responsive-spacer -->
 
-<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|dark"},":hover":{"color":{"text":"var:preset|color|dark"}}}}},"textColor":"dark","fontSize":"paragraph"} -->
-<p class="has-dark-color has-text-color has-link-color has-paragraph-font-size"><a href="tel: monica@jco.fi">045 651 7914</a><br><a href="mailto:monica@jco.fi">monica@jco.fi</a></p>
-<!-- /wp:paragraph -->
+<!-- wp:pattern {"slug":"jcore/contact-form-sv"} /-->
 
-<!-- wp:group {"style":{"spacing":{"padding":{"top":"0","bottom":"0"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-<div class="wp-block-group" style="padding-top:0;padding-bottom:0"><!-- wp:paragraph {"style":{"spacing":{"margin":{"right":"var:preset|spacing|fluid-small"}},"elements":{"link":{"color":{"text":"var:preset|color|dark"}}}},"textColor":"dark"} -->
-<p class="has-dark-color has-text-color has-link-color" style="margin-right:var(--wp--preset--spacing--fluid-small)"><a href="https://calendly.com/monica-javanainen/varaa-sinulle-sopiva-aika-kalenteristani-30min" target="_blank" rel="noreferrer noopener"><strong>Boka en 30 min tid från min kalender här</strong></a></p>
-<!-- /wp:paragraph -->
+<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
+<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
+<!-- /wp:gridible/responsive-spacer -->
 
-<!-- wp:image {"lightbox":{"enabled":false},"id":5645,"sizeSlug":"full","linkDestination":"custom","style":{"layout":{"selfStretch":"fit","flexSize":null}}} -->
-<figure class="wp-block-image size-full"><a href="https://calendly.com/monica-javanainen/varaa-sinulle-sopiva-aika-kalenteristani-30min" target="_blank" rel="noreferrer noopener"><img src="/wp-content/uploads/2024/09/arrow-white-ball.svg" alt="" class="wp-image-5645"/></a></figure>
-<!-- /wp:image --></div>
-<!-- /wp:group --></div>
-<!-- /wp:group -->
+<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
+<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
+<!-- /wp:gridible/responsive-spacer -->
 
-<!-- wp:group {"style":{"layout":{"rowSpan":"1","columnSpan":"3"},"spacing":{"padding":{"top":"0","bottom":"0"},"margin":{"top":"var:preset|spacing|fluid-large","bottom":"var:preset|spacing|fluid-large"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--fluid-large);margin-bottom:var(--wp--preset--spacing--fluid-large);padding-top:0;padding-bottom:0"><!-- wp:heading {"level":3,"fontSize":"heading-5"} -->
-<h3 class="wp-block-heading has-heading-5-font-size">Ta kontakt</h3>
-<!-- /wp:heading -->
-
-<!-- wp:gravityforms/form {"formId":"4","title":false,"inputPrimaryColor":"#204ce5"} /-->
-
-<!-- wp:paragraph {"style":{"layout":{"columnSpan":1,"rowSpan":1}},"fontSize":"heading-5"} -->
-<p class="has-heading-5-font-size"></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
-<!-- /wp:group -->
+<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
+<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
+<!-- /wp:gridible/responsive-spacer -->
