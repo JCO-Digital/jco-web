@@ -94,6 +94,10 @@
     }
 }
 /* Lower page hero: H1 only, ingress below the hero */
+.wp-block-cover.hero-low.has-custom-content-position.has-custom-content-position .wp-block-cover__inner-container {
+    /* core shrinks it to the content with a custom content position; full width lets the wide group align */
+    width: 100%;
+}
 .hero-low h1 {
     margin: 0;
     text-shadow: rgb(0, 0, 0, 0.15) 0 0 10px;
