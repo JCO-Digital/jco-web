@@ -37,13 +37,6 @@ h6 {
   line-height: 1.3;
 }
 
-/* Ingress: text set to the Ingress size is Medium with a 1.4 line-height. */
-p.has-ingress-font-size,
-.ingress {
-  font-weight: 500;
-  line-height: 1.4;
-}
-
 main {
   a {
     color: var(--wp--preset--color--dark);
