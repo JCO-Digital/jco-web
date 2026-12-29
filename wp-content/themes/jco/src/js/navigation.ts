@@ -142,8 +142,8 @@ function initMobileNav(nav: HTMLElement) {
 }
 
 /*
- * DOMContentLoaded can fire more than once (Cookiebot re-dispatches it), so
- * each nav is only initialised once. Otherwise every click toggles twice.
+ * Each nav is only initialised once, as initNavigation can run several times
+ * (see below). Otherwise every click toggles twice.
  */
 const initOnce = (selector: string, init: (nav: HTMLElement) => void) => {
   document.querySelectorAll<HTMLElement>(selector).forEach((nav) => {
@@ -153,7 +153,16 @@ const initOnce = (selector: string, init: (nav: HTMLElement) => void) => {
   });
 };
 
-window.addEventListener("DOMContentLoaded", () => {
+const initNavigation = () => {
   initOnce("[data-desktop-nav]", initDesktopNav);
   initOnce("[data-mobile-nav]", initMobileNav);
-});
+};
+
+/*
+ * The script is loaded in the footer, so the navs already exist: start right
+ * away. Cookiebot's automatic blocking holds back DOMContentLoaded listeners
+ * until it has finished (also on domains not registered in Cookiebot), which
+ * left the menus dead. The listener is only a fallback for loading in <head>.
+ */
+initNavigation();
+window.addEventListener("DOMContentLoaded", initNavigation);

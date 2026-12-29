@@ -30,6 +30,15 @@ require_once __DIR__ . '/includes/gutenberg.php';
 add_action( 'after_setup_theme', 'Jcore\Ilme\setup' );
 add_action( 'wp_enqueue_scripts', 'Jcore\Ilme\scripts' );
 
+// The navigation sets no cookies, so Cookiebot's automatic blocking should not hold it back.
+add_filter(
+	'cybot_cookiebot_ignore_scripts',
+	function ( $scripts ) {
+		$scripts[] = '/themes/jco/dist/js/navigation.js';
+		return $scripts;
+	}
+);
+
 // Hide LearnDash support template if LearnDash is not installed.
 add_filter( 'theme_page_templates', 'Jcore\Ilme\exclude_template_learndash_content' );
 
