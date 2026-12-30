@@ -21,8 +21,8 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"align":"full","layout":{"type":"constrained","justifyContent":"right"}} -->
-<div class="wp-block-group alignfull"><!-- wp:spacer {"height":"80px"} -->
-<div style="height:80px" aria-hidden="true" class="wp-block-spacer"></div>
+<div class="wp-block-group alignfull"><!-- wp:spacer {"height":"1rem","className":"is-style-lg"} -->
+<div style="height:1rem" aria-hidden="true" class="wp-block-spacer is-style-lg"></div>
 <!-- /wp:spacer -->
 
 <!-- wp:heading {"textAlign":"right","level":4,"style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}}},"textColor":"white","fontSize":"heading-3"} -->
