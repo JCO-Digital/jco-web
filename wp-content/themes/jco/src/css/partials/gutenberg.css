@@ -28,6 +28,7 @@
     .wp-block-lohko-card-container,
     .wp-block-yoast-faq-block,
     .wp-block-lohko-image-text,
+    .wp-block-lohko-text-container,
     .wp-block-group.is-style-box
   ):not(:last-child):not(:has(+ :is(.wp-block-gridible-responsive-spacer, :where(.wp-block-spacer[class*="is-style-"])))) {
   margin-bottom: 1.5rem;

@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lohko/text-container",
+	"version": "0.1.0",
+	"title": "Text and text",
+	"category": "widgets",
+	"icon": "columns",
+	"description": "Like Image and text, but with text on both sides: a narrow text box (40 %) beside a wide one (60 %). Both take headings, texts, lists, buttons and other normal blocks. The narrow box can be on the left or the right; on phones it is always first.",
+	"keywords": [ "text", "columns", "two texts", "teksti", "palstat", "nosto" ],
+	"attributes": {
+		"narrowRight": {
+			"type": "boolean",
+			"default": false
+		},
+		"align": {
+			"type": "string",
+			"default": "wide"
+		}
+	},
+	"allowedBlocks": [ "lohko/text-item" ],
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	},
+	"textdomain": "lohko",
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css"
+}

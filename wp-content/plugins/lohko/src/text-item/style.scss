@@ -1,0 +1,38 @@
+@use "media";
+
+/**
+ * A text box in Text and text: looks like the text side of Image and text,
+ * but the text starts from the top so the two boxes' headings line up.
+ * The narrow box (the first one) has less padding at the sides.
+ */
+.wp-block-lohko-text-item {
+	display: flex;
+	flex-direction: column;
+	padding: 2.5rem 1.5rem;
+	border-radius: 20px;
+	background-color: var(--wp--preset--color--white, #fff);
+
+	@include media.breakpoint(md) {
+		padding: 3rem;
+	}
+
+	@include media.breakpoint(lg) {
+		padding: 4rem 5rem;
+
+		&:first-child {
+			padding-inline: 3rem;
+		}
+	}
+
+	> :first-child {
+		margin-top: 0;
+	}
+
+	> :last-child {
+		margin-bottom: 0;
+	}
+
+	.wp-block-buttons {
+		margin-top: 1.5rem;
+	}
+}

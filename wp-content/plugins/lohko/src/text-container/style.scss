@@ -1,0 +1,42 @@
+@use "media";
+
+/**
+ * Text and text: the same layout as Image and text (image-text/style.scss),
+ * with a text box in the image's place. The first box is the narrow one
+ * (40 %). "Narrow box on the right" (.is-narrow-right) swaps the sides from
+ * lg up; below that the narrow box is always first.
+ */
+.wp-block-lohko-text-container {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 1.25rem;
+
+	// The same space between rows as between two Image and text blocks, also
+	// when the two kinds are mixed.
+	& + &,
+	.wp-block-lohko-image-text + &,
+	+ .wp-block-lohko-image-text {
+		margin-top: 2.5rem;
+	}
+
+	@include media.breakpoint(lg) {
+		grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+		gap: 1.875rem;
+
+		&.is-narrow-right {
+			grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+
+			> .wp-block-lohko-text-item {
+				grid-row: 1;
+
+				&:first-child {
+					grid-column: 2;
+				}
+
+				&:last-child {
+					grid-column: 1;
+				}
+			}
+		}
+	}
+}
