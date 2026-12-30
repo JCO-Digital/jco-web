@@ -1,0 +1,57 @@
+/*
+ * Responsive spacer styles on the core spacer (JCORE3), registered in
+ * includes/gutenberg.php. The block is always 1rem high and the padding makes
+ * the space, so one block covers every screen size. Large is the same as the
+ * old Gridible spacer set (32 / 64 / 90px, same breakpoints).
+ */
+.wp-block-spacer:is(.is-style-sm, .is-style-md, .is-style-lg, .is-style-xl) {
+  box-sizing: border-box;
+  /* Over the block's inline height, e.g. an old 100px spacer given a style. */
+  height: 1rem !important;
+}
+
+/* Mobile */
+.wp-block-spacer.is-style-sm {
+  padding-top: 1rem;
+}
+.wp-block-spacer.is-style-md {
+  padding-top: 1.5rem;
+}
+.wp-block-spacer.is-style-lg {
+  padding-top: 2rem;
+}
+.wp-block-spacer.is-style-xl {
+  padding-top: 3rem;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+  .wp-block-spacer.is-style-sm {
+    padding-top: 1.5rem;
+  }
+  .wp-block-spacer.is-style-md {
+    padding-top: 2.5rem;
+  }
+  .wp-block-spacer.is-style-lg {
+    padding-top: 4rem;
+  }
+  .wp-block-spacer.is-style-xl {
+    padding-top: 6rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1080px) {
+  .wp-block-spacer.is-style-sm {
+    padding-top: 2rem;
+  }
+  .wp-block-spacer.is-style-md {
+    padding-top: 3.5rem;
+  }
+  .wp-block-spacer.is-style-lg {
+    padding-top: 5.625rem;
+  }
+  .wp-block-spacer.is-style-xl {
+    padding-top: 8rem;
+  }
+}

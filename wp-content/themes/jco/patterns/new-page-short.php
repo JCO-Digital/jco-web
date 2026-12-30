@@ -2,7 +2,7 @@
 /**
  * Title: New page (short)
  * Slug: jcore/new-page-short
- * Description: A short whole page: low hero with the H1, ingress, two image and text blocks, checklist, a third image and text block with a list, a short text, FAQ and the Nostoboksi. Gridible responsive spacers between the sections and at the end.
+ * Description: A short whole page: low hero with the H1, ingress, two image and text blocks, checklist, a third image and text block with a list, a short text, FAQ and the Nostoboksi. Responsive spacers between the sections and at the end.
  * Categories: featured
  * Keywords: page, whole page, new page, short, template, uusi sivu
  * Viewport Width: 1280
@@ -21,9 +21,9 @@ $hero_image = wp_get_upload_dir()['baseurl'] . '/2024/10/jarjestelma-hero-scaled
 <!-- /wp:group --></div></div>
 <!-- /wp:cover -->
 
-<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
+<!-- wp:spacer {"height":"1rem","className":"is-style-lg"} -->
+<div style="height:1rem" aria-hidden="true" class="wp-block-spacer is-style-lg"></div>
+<!-- /wp:spacer -->
 
 <!-- wp:paragraph {"fontSize":"ingress"} -->
 <p class="has-ingress-font-size">Tee kuvistasi osa käyttäjäkokemusta.</p>
@@ -33,25 +33,9 @@ $hero_image = wp_get_upload_dir()['baseurl'] . '/2024/10/jarjestelma-hero-scaled
 <p class="has-ingress-font-size">Yksi kuva kertoo enemmän kuin tuhat sanaa, mutta interaktiivinen kuva kertoo koko tarinan. J&amp;Co:n kuvatyökalulla muutat staattiset kuvat osallistavaksi tietolähteeksi. Kun kuvaan lisätään selityspisteitä, hotspoteja, käyttäjä voi tutkia sisältöä omaan tahtiinsa ja löytää olennaisen nopeasti. Se toimii erityisesti tilanteissa, joissa pelkkä tekstikuvaus ei riitä.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
+<!-- wp:spacer {"height":"1rem","className":"is-style-lg"} -->
+<div style="height:1rem" aria-hidden="true" class="wp-block-spacer is-style-lg"></div>
+<!-- /wp:spacer -->
 
 <!-- wp:lohko/image-text {"imageId":12501,"focalPoint":{"x":0.58,"y":0.39}} -->
 <!-- wp:heading -->
@@ -81,17 +65,9 @@ $hero_image = wp_get_upload_dir()['baseurl'] . '/2024/10/jarjestelma-hero-scaled
 <!-- /wp:paragraph -->
 <!-- /wp:lohko/image-text -->
 
-<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
+<!-- wp:spacer {"height":"1rem","className":"is-style-lg"} -->
+<div style="height:1rem" aria-hidden="true" class="wp-block-spacer is-style-lg"></div>
+<!-- /wp:spacer -->
 
 <!-- wp:heading {"align":"wide"} -->
 <h2 class="wp-block-heading alignwide">Mitä WordPress-ylläpito sisältää?</h2>
@@ -117,17 +93,9 @@ $hero_image = wp_get_upload_dir()['baseurl'] . '/2024/10/jarjestelma-hero-scaled
 <!-- wp:lohko/card-item {"text":"Nimetty yhteyshenkilö, joka tuntee sivustosi"} /--></div>
 <!-- /wp:lohko/card-container -->
 
-<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
+<!-- wp:spacer {"height":"1rem","className":"is-style-lg"} -->
+<div style="height:1rem" aria-hidden="true" class="wp-block-spacer is-style-lg"></div>
+<!-- /wp:spacer -->
 
 <!-- wp:lohko/image-text {"imageId":12519,"focalPoint":{"x":0.58,"y":0.39}} -->
 <!-- wp:heading -->
@@ -169,17 +137,9 @@ $hero_image = wp_get_upload_dir()['baseurl'] . '/2024/10/jarjestelma-hero-scaled
 <!-- /wp:list -->
 <!-- /wp:lohko/image-text -->
 
-<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
+<!-- wp:spacer {"height":"1rem","className":"is-style-lg"} -->
+<div style="height:1rem" aria-hidden="true" class="wp-block-spacer is-style-lg"></div>
+<!-- /wp:spacer -->
 
 <!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Tuntityönä tai palvelupaketin muodossa</h3>
@@ -189,17 +149,9 @@ $hero_image = wp_get_upload_dir()['baseurl'] . '/2024/10/jarjestelma-hero-scaled
 <p>Pienkehitystä voit ostaa tuntityönä tai kuukausittaisena palvelupakettina. Tuntityössä laskutus perustuu toteutuneisiin työtunteihin (105–120 €/h). </p>
 <!-- /wp:paragraph -->
 
-<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
+<!-- wp:spacer {"height":"1rem","className":"is-style-lg"} -->
+<div style="height:1rem" aria-hidden="true" class="wp-block-spacer is-style-lg"></div>
+<!-- /wp:spacer -->
 
 <!-- wp:heading -->
 <h2 class="wp-block-heading">Usein kysyttyä</h2>
@@ -209,17 +161,9 @@ $hero_image = wp_get_upload_dir()['baseurl'] . '/2024/10/jarjestelma-hero-scaled
 <div class="schema-faq wp-block-yoast-faq-block"><div class="schema-faq-section" id="faq-question-1796478163504"><strong class="schema-faq-question"><strong>Mitä eroa on hostingilla ja ylläpidolla?</strong></strong> <p class="schema-faq-answer">Hosting pitää sivuston turvassa: palvelin, valvonta 24/7 ja tietoturvapäivitykset. Ylläpito pitää sivuston ajan tasalla: WordPressin, teeman ja lisäosien versiopäivitykset testataan ja asennetaan säännöllisesti.</p> </div> <div class="schema-faq-section" id="faq-question-1796478175759"><strong class="schema-faq-question"><strong>Kuinka usein WordPress-sivusto pitää päivittää?</strong></strong> <p class="schema-faq-answer">Lisäosien ja teeman versiopäivitykset kannattaa tehdä vähintään kuukausittain. Ylläpidossa päivitämme ne kuukausittain ja Business-ylläpidossa kahden viikon välein. </p> </div> <div class="schema-faq-section" id="faq-question-1796478193608"><strong class="schema-faq-question"><strong>Mitä tapahtuu, jos päivitys rikkoo sivuston</strong>?</strong> <p class="schema-faq-answer">Testaamme päivitykset staging-ympäristössä ennen julkaisua, joten useimmat ongelmat löytyvät ennen kuin ne näkyvät kävijöille. Jos jokin silti rikkoutuu, korjaamme sen osana ylläpitoa.</p> </div> <div class="schema-faq-section" id="faq-question-1796478220558"><strong class="schema-faq-question"><strong>Päivitetäänkö myös WordPress ja PHP?</strong></strong> <p class="schema-faq-answer">Päivitetään. WordPressin ja PHP:n versiopäivitykset tehdään suunnitellusti, kun uusi versio julkaistaan, ja testataan ensin, että teema ja lisäosat toimivat sen kanssa.</p> </div> <div class="schema-faq-section" id="faq-question-1796478254092"><strong class="schema-faq-question"><strong>Hoidatteko maksullisten lisäosien lisenssit</strong>?</strong> <p class="schema-faq-answer">Hoidamme. Pidämme kirjaa sivuston lisäosista, lisensseistä ja verkkotunnuksista ja huolehdimme, ettei lisenssi vanhene huomaamatta.</p> </div> </div>
 <!-- /wp:yoast/faq-block -->
 
-<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
+<!-- wp:spacer {"height":"1rem","className":"is-style-lg"} -->
+<div style="height:1rem" aria-hidden="true" class="wp-block-spacer is-style-lg"></div>
+<!-- /wp:spacer -->
 
 <!-- wp:group {"align":"wide","className":"is-style-box","backgroundColor":"butter","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 <div class="wp-block-group alignwide is-style-box has-butter-background-color has-background"><!-- wp:group {"style":{"layout":{"selfStretch":"fixed","flexSize":"36rem"}},"layout":{"type":"default"}} -->
@@ -239,14 +183,6 @@ $hero_image = wp_get_upload_dir()['baseurl'] . '/2024/10/jarjestelma-hero-scaled
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
+<!-- wp:spacer {"height":"1rem","className":"is-style-lg"} -->
+<div style="height:1rem" aria-hidden="true" class="wp-block-spacer is-style-lg"></div>
+<!-- /wp:spacer -->

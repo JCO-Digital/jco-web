@@ -85,28 +85,12 @@
 <!-- wp:acf/post-grid {"name":"acf/post-grid","data":{"posts_to_show":["5484","5356","5289"],"_posts_to_show":"field_5e15c2603187a","custom_columns":"0","_custom_columns":"field_5e15c2603187a_custom_columns","columns":"3","_columns":"field_5e15c26031877c"},"align":"wide","mode":"edit"} /--></div>
 <!-- /wp:group -->
 
-<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
+<!-- wp:spacer {"height":"1rem","className":"is-style-lg"} -->
+<div style="height:1rem" aria-hidden="true" class="wp-block-spacer is-style-lg"></div>
+<!-- /wp:spacer -->
 
 <!-- wp:pattern {"slug":"jcore/contact-form-sv"} /-->
 
-<!-- wp:gridible/responsive-spacer {"height":"90px","visibility":{"small":false,"medium":false,"large":true},"className":"desktop-big","metadata":{"name":"Offset Desktop 16*6 = 96px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--md desktop-big" style="height:90px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"64px","visibility":{"small":false,"medium":true,"large":false},"className":"tablet-medium","metadata":{"name":"Offset Tablet 16*4 = 64px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--sm gridible-hidden--lg tablet-medium" style="height:64px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
-
-<!-- wp:gridible/responsive-spacer {"height":"32px","visibility":{"small":true,"medium":false,"large":false},"className":"mobile-small","metadata":{"name":"Offset Mobile 16*2 =32px"}} -->
-<div class="wp-block-gridible-responsive-spacer gridible-hidden--md gridible-hidden--lg mobile-small" style="height:32px" aria-hidden="true"></div>
-<!-- /wp:gridible/responsive-spacer -->
+<!-- wp:spacer {"height":"1rem","className":"is-style-lg"} -->
+<div style="height:1rem" aria-hidden="true" class="wp-block-spacer is-style-lg"></div>
+<!-- /wp:spacer -->

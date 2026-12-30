@@ -29,7 +29,7 @@
     .wp-block-yoast-faq-block,
     .wp-block-lohko-image-text,
     .wp-block-group.is-style-box
-  ):not(:last-child):not(:has(+ .wp-block-gridible-responsive-spacer)) {
+  ):not(:last-child):not(:has(+ :is(.wp-block-gridible-responsive-spacer, :where(.wp-block-spacer[class*="is-style-"])))) {
   margin-bottom: 1.5rem;
 }
 
