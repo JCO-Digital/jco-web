@@ -3,18 +3,14 @@
 	"apiVersion": 3,
 	"name": "lohko/text-item",
 	"version": "0.1.0",
-	"title": "Text box",
+	"title": "Text side",
 	"category": "widgets",
 	"icon": "text",
-	"description": "One of the two text boxes in Text and text. White unless a background colour is chosen.",
+	"description": "One of the two texts in Text and text.",
 	"parent": [ "lohko/text-container" ],
 	"supports": {
 		"html": false,
-		"reusable": false,
-		"color": {
-			"background": true,
-			"text": true
-		}
+		"reusable": false
 	},
 	"textdomain": "lohko",
 	"editorScript": "file:./index.js",

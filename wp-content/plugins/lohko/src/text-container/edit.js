@@ -50,8 +50,8 @@ export default function Edit( { attributes, setAttributes } ) {
 						}
 						label={
 							narrowRight
-								? __( 'Narrow box on the left', 'lohko' )
-								: __( 'Narrow box on the right', 'lohko' )
+								? __( 'Narrow text on the left', 'lohko' )
+								: __( 'Narrow text on the right', 'lohko' )
 						}
 						onClick={ () =>
 							setAttributes( { narrowRight: ! narrowRight } )
@@ -63,9 +63,9 @@ export default function Edit( { attributes, setAttributes } ) {
 				<PanelBody title={ __( 'Settings', 'lohko' ) }>
 					<ToggleControl
 						__nextHasNoMarginBottom
-						label={ __( 'Narrow box on the right', 'lohko' ) }
+						label={ __( 'Narrow text on the right', 'lohko' ) }
 						help={ __(
-							'On phones the narrow box is always first.',
+							'On phones the narrow text is always first.',
 							'lohko'
 						) }
 						checked={ narrowRight }

@@ -6,7 +6,7 @@
 	"title": "Text and text",
 	"category": "widgets",
 	"icon": "columns",
-	"description": "Like Image and text, but with text on both sides: a narrow text box (40 %) beside a wide one (60 %). Both take headings, texts, lists, buttons and other normal blocks. The narrow box can be on the left or the right; on phones it is always first.",
+	"description": "Like Image and text, but with text on both sides: a narrow text (40 %) beside a wide one (60 %) on one shared background, white unless another colour is chosen. Both take headings, texts, lists, buttons and other normal blocks. The narrow text can be on the left or the right; on phones it is always first.",
 	"keywords": [ "text", "columns", "two texts", "teksti", "palstat", "nosto" ],
 	"attributes": {
 		"narrowRight": {
@@ -22,7 +22,11 @@
 	"supports": {
 		"html": false,
 		"anchor": true,
-		"align": [ "wide", "full" ]
+		"align": [ "wide", "full" ],
+		"color": {
+			"background": true,
+			"text": true
+		}
 	},
 	"textdomain": "lohko",
 	"editorScript": "file:./index.js",

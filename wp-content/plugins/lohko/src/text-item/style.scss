@@ -1,26 +1,34 @@
 @use "media";
 
 /**
- * A text box in Text and text: looks like the text side of Image and text,
- * but the text starts from the top so the two boxes' headings line up.
- * The narrow box (the first one) has less padding at the sides.
+ * One of the texts in Text and text; the background is the container's. The
+ * texts start from the top, so their headings line up. The wide text sits
+ * where the text of Image and text does; the narrow one (the first) only has
+ * padding on its outer side.
  */
 .wp-block-lohko-text-item {
 	display: flex;
 	flex-direction: column;
 	padding: 2.5rem 1.5rem;
-	border-radius: 20px;
-	background-color: var(--wp--preset--color--white, #fff);
 
 	@include media.breakpoint(md) {
 		padding: 3rem;
+	}
+
+	// Stacked: the space between the texts is the first one's padding.
+	&:last-child {
+		padding-top: 0;
 	}
 
 	@include media.breakpoint(lg) {
 		padding: 4rem 5rem;
 
 		&:first-child {
-			padding-inline: 3rem;
+			padding-inline: 5rem 0;
+		}
+
+		&:last-child {
+			padding-top: 4rem;
 		}
 	}
 
