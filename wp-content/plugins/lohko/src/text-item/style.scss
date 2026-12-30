@@ -15,7 +15,12 @@
 		padding: 3rem;
 	}
 
-	// Stacked: the space between the texts is the first one's padding.
+	// Stacked: the space between the texts is the first one's bottom padding,
+	// smaller than the box's own so the texts read as one.
+	&:first-child {
+		padding-bottom: 1.5rem;
+	}
+
 	&:last-child {
 		padding-top: 0;
 	}
@@ -25,6 +30,7 @@
 
 		&:first-child {
 			padding-inline: 5rem 0;
+			padding-bottom: 4rem;
 		}
 
 		&:last-child {
