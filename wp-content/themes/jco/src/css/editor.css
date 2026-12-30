@@ -12,6 +12,34 @@
     opacity: 0.2;
     background: lightgrey;
   }
+  /* Spacers are invisible on the site: show them in the editor, with their size. */
+  .wp-block-spacer {
+    position: relative;
+    background: rgb(0 0 0 / 10%);
+    &::after {
+      content: "Spacer";
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #555;
+      font: 500 11px/1 sans-serif;
+      pointer-events: none;
+    }
+    &.is-style-sm::after {
+      content: "Spacer: Small";
+    }
+    &.is-style-md::after {
+      content: "Spacer: Medium";
+    }
+    &.is-style-lg::after {
+      content: "Spacer: Large";
+    }
+    &.is-style-xl::after {
+      content: "Spacer: X-Large";
+    }
+  }
   /*Gridible Block Offset backend styling */
   .wp-block-gridible-responsive-spacer {
     background: lightgrey;
