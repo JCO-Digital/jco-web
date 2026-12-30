@@ -29,3 +29,11 @@
     }
   }
 }
+
+/*
+ * A case among blog lifts gets the same square image as they have (tease.css).
+ * !important beats the inline aspect-ratio the case tease sets.
+ */
+.block-post_grid .posts-highlight:has(> .tease-post) .image-container {
+  aspect-ratio: 1 / 1 !important;
+}
