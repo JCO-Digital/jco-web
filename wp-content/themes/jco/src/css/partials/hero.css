@@ -110,15 +110,15 @@
 }
 
 /*
- * Front page: same minimum height as the low hero, growing with its content.
+ * Front page: a bit taller than the low hero, growing with its content.
  * The block is saved with 150vh and its own padding inline, hence !important.
  */
 .home .wp-block-cover.hero-pattern {
-    min-height: 600px !important;
+    min-height: 950px !important;
     /* the heading now sits near the top, keep it clear of the fixed navigation */
     padding-top: var(--page-offset-top) !important;
     @media (width < var(--breakpoint-md)) {
-        min-height: 480px !important;
+        min-height: 740px !important;
     }
     .wp-block-cover__inner-container {
         min-height: 0;
