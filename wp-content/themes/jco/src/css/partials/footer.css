@@ -30,13 +30,22 @@ footer {
 
 /* Some */
 .social-media-links {
-  a:hover {
-    .has--color {
-      color: var(--wp--preset--color--brand);
-    }
+  .fa-circle,
+  .fa-inverse {
+    transition: color 0.2s ease;
   }
   .fa-inverse {
     color: var(--wp--preset--color--brand);
+  }
+  /* Swap the colors: the circle fills in and the icon turns dark, so it stays visible. */
+  a:hover,
+  a:focus-visible {
+    .fa-circle {
+      color: var(--wp--preset--color--brand);
+    }
+    .fa-inverse {
+      color: var(--wp--preset--color--dark);
+    }
   }
 }
 
