@@ -53,7 +53,7 @@
 			<a class="mobile-nav__cta" href="{{ contact.link }}" target="{{ contact.target }}">{{ contact.title }}</a>
 		{% endif %}
 
-		{% if switcher is not empty %}
+		{% if show_language_switcher and switcher is not empty %}
 			<ul class="mobile-nav__lang">
 				{# Same order as the design: Swedish, English, Finnish. #}
 				{% for code in ['sv', 'en', 'fi'] %}

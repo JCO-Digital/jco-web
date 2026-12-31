@@ -60,7 +60,7 @@
 				{% endfor %}
 			</ul>
 
-			{% if switcher is not empty %}
+			{% if show_language_switcher and switcher is not empty %}
 				<div class="desktop-nav__lang has-dropdown" data-nav-item>
 					<button type="button" class="desktop-nav__link desktop-nav__lang-toggle" aria-expanded="false" aria-controls="desktop-nav-lang" aria-label="{{ __('Change language', 'jcore') }}" data-nav-trigger>
 						{% include 'images/globe.twig' %}

@@ -65,6 +65,8 @@ function context( $context ) {
 		}
 		$context['languages']     = $languages;
 		$context['switcher']      = $switcher;
+		// Set to true to show the language switcher in the desktop and mobile navigation.
+		$context['show_language_switcher'] = false;
 		$context['language']      = pll_current_language();
 		$context['language_name'] = pll_current_language( 'name' );
 		$context['locale']        = pll_current_language( 'locale' );
