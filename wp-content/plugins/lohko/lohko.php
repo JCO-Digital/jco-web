@@ -162,6 +162,7 @@ add_filter( 'jcore_silta_block_references', __NAMESPACE__ . '\\silta_block_refer
  */
 function silta_block_references( array $paths ): array {
 	$paths['lohko/image-text'] = array( 'imageId' => 'post' );
+	$paths['lohko/image-card'] = array( 'imageId' => 'post' );
 
 	return $paths;
 }

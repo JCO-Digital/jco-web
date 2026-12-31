@@ -1,0 +1,102 @@
+/**
+ * Image card (the front page's small service cards): one white rounded box,
+ * a narrow image filling its left side, a title, a short text and a link with
+ * an arrow on the right. The sizes follow the width of the lohko/image-cards
+ * around it, not the window's.
+ */
+.wp-block-lohko-image-card {
+	display: grid;
+	grid-template-columns: 110px minmax(0, 1fr);
+	overflow: hidden;
+	border-radius: 16px;
+	background-color: var(--wp--preset--color--white, #fff);
+	color: var(--wp--preset--color--dark, #151515);
+
+	@container lohko-image-cards (min-width: 960px) {
+		grid-template-columns: 190px minmax(0, 1fr);
+	}
+
+	.lohko-image-card__image {
+		position: relative;
+		min-height: 150px;
+		background: color-mix(in srgb, var(--wp--preset--color--dark, #151515) 6%, transparent);
+
+		@container lohko-image-cards (min-width: 960px) {
+			min-height: 230px;
+		}
+
+		img {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+		}
+
+		// The editor's "select image" placeholder fills the box.
+		.components-placeholder {
+			position: absolute;
+			inset: 0;
+			min-height: 0;
+		}
+	}
+
+	.lohko-image-card__content {
+		padding: 1.125rem;
+
+		@container lohko-image-cards (min-width: 960px) {
+			padding: 1.75rem 1.625rem;
+		}
+	}
+
+	.lohko-image-card__title {
+		margin: 0;
+		font-family: var(--wp--preset--font-family--molitor, inherit);
+		font-size: 1.25rem;
+		font-weight: 400;
+		line-height: 1.15;
+		color: inherit;
+		overflow-wrap: break-word;
+
+		@container lohko-image-cards (min-width: 960px) {
+			font-size: 1.5rem;
+		}
+	}
+
+	.lohko-image-card__text {
+		margin: 0.375rem 0 0.625rem;
+		font-size: 0.875rem;
+		line-height: 1.55;
+		color: #444;
+
+		@container lohko-image-cards (min-width: 960px) {
+			margin: 0.625rem 0 1rem;
+			font-size: 0.9375rem;
+		}
+	}
+
+	.lohko-image-card__link {
+		font-size: 0.875rem;
+		font-weight: 700;
+		color: inherit;
+		text-decoration: none;
+
+		&::after {
+			content: "\2009→" / "";
+		}
+
+		&:hover {
+			text-decoration: underline;
+		}
+
+		&:focus-visible {
+			outline: 3px solid var(--wp--preset--color--purple, #844dd6);
+			outline-offset: 3px;
+		}
+
+		// In the editor the link is a <div> around the editable text.
+		> span {
+			display: inline-block;
+		}
+	}
+}

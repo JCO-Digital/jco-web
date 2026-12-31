@@ -1,0 +1,26 @@
+/**
+ * Image cards (the front page's small service cards): lohko/image-card blocks
+ * two in a row, all as tall as the tallest in their row, below each other
+ * when there is no room for two. The block's own width decides, not the
+ * window's, so it also works in a narrow column; the cards use the same
+ * container.
+ */
+.wp-block-lohko-image-cards {
+	container: lohko-image-cards / inline-size;
+}
+
+.lohko-image-cards__grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 0.875rem;
+
+	@container lohko-image-cards (min-width: 760px) {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 1.375rem;
+	}
+
+	// The editor's wrapper around the "add block" button.
+	> .block-list-appender {
+		align-self: center;
+	}
+}

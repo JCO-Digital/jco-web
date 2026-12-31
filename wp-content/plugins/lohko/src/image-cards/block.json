@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lohko/image-cards",
+	"version": "0.1.0",
+	"title": "Image cards",
+	"category": "widgets",
+	"icon": "grid-view",
+	"description": "Small cards two in a row, each with an image on the left and a title, a text and a link on the right. A smaller companion to Image and text. On phones the cards are below each other.",
+	"keywords": [ "cards", "image", "services", "kortit", "kuvakortit", "palvelut", "nostot" ],
+	"attributes": {
+		"align": {
+			"type": "string",
+			"default": "wide"
+		}
+	},
+	"allowedBlocks": [ "lohko/image-card" ],
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	},
+	"textdomain": "lohko",
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css"
+}

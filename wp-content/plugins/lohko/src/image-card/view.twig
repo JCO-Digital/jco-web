@@ -1,0 +1,14 @@
+<div {{ wrapper_attributes }}>
+	<div class="lohko-image-card__image">{{ image }}</div>
+	<div class="lohko-image-card__content">
+		{% if title %}
+			<h3 class="lohko-image-card__title">{{ title }}</h3>
+		{% endif %}
+		{% if text %}
+			<p class="lohko-image-card__text">{{ text }}</p>
+		{% endif %}
+		{% if link_url and link_text %}
+			<a class="lohko-image-card__link" href="{{ link_url }}"{% if new_tab %} target="_blank" rel="noopener"{% endif %}>{{ link_text }}</a>
+		{% endif %}
+	</div>
+</div>
